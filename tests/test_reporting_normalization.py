@@ -1,7 +1,10 @@
 """Unit tests for reporting presentation normalization (deterministic)."""
 
+import json
 import sys
 from pathlib import Path
+
+import pytest
 
 # Project root (parent of tests/)
 _ROOT = Path(__file__).resolve().parent.parent
@@ -17,8 +20,12 @@ from reporting_utils import (
     RE_FORMAT1_SUSPENSE_ACCOUNT,
     build_balance_sheet_format1,
     build_retained_earnings_rollup,
+    group_balance_sheet_rows,
+    group_rows,
+    infer_pat_already_in_tb_retained,
     normalize_for_reporting,
     reclassify_bad_debt_provision_to_debtors,
+    split_rows,
     sum_bal,
     sum_cat,
     trial_balance_export_payload,
@@ -347,6 +354,86 @@ def test_apply_format1_balance_sheet_suspense_closes_gap():
     )
 
 
+def test_offsetting_equity_debit_credit_nets_to_zero_not_abs_inflated():
+    """
+    QBO-style offsetting equity (e.g. reserve debit vs retained credit) must net in
+    reporting totals, not sum as two positive abs() legs.
+    """
+    grouped = {
+        "equity": {
+            "reserves": [
+                {
+                    "name": "Opening balance / clearing",
+                    "balance": 10000.0,
+                    "raw_balance": 10000.0,
+                },
+            ],
+            "retained_earnings": [
+                {
+                    "name": "Retained profit balance forward account",
+                    "balance": -10000.0,
+                    "raw_balance": -10000.0,
+                },
+            ],
+        },
+    }
+    n = normalize_for_reporting(grouped)
+    assert sum_cat(n, "equity") == 0.0
+    assert sum_bal(n, "equity", "reserves") == -10000.0
+    assert sum_bal(n, "equity", "retained_earnings") == 10000.0
+
+
+def test_infer_pat_true_when_retained_tb_includes_pat_not_double_counted():
+    """Surplus ~0 with non-zero PAT ⇒ retained TB line already includes PAT."""
+    grouped = {
+        "current_assets": {
+            "cash": [{"name": "Cash", "balance": 1200.0, "raw_balance": 1200.0}],
+        },
+        "current_liabilities": {
+            "creditors": [
+                {"name": "Creditors", "balance": -400.0, "raw_balance": -400.0},
+            ],
+        },
+        "equity": {
+            "retained_earnings": [
+                {
+                    "name": "Retained Earnings",
+                    "balance": -800.0,
+                    "raw_balance": -800.0,
+                },
+            ],
+        },
+    }
+    n = normalize_for_reporting(grouped)
+    pat = 200.0
+    assert infer_pat_already_in_tb_retained(n, pat) is True
+    r = build_retained_earnings_rollup(n, {"profit_after_tax": pat})
+    assert r["pat_already_in_tb_retained"] is True
+    assert r["closing"] == 800.0
+    assert r["brought_forward"] == 600.0
+    bs = build_balance_sheet_format1(n, {"profit_after_tax": pat})
+    assert extract_total_equity(bs) == 800.0
+    assert apply_format1_balance_sheet_suspense(bs) is None
+
+
+def test_qbo_2025_sample_no_format1_suspense_when_tb_balanced():
+    """Regression: balanced QBO-style TB must not emit format-1 suspense (equity netting)."""
+    path = _ROOT / "output" / "QBO_2025.json"
+    if not path.is_file():
+        pytest.skip("output/QBO_2025.json not present")
+    with path.open(encoding="utf-8") as f:
+        rows = [r for r in json.load(f)["trial_balance"] if not r.get("synthetic")]
+    from reporting import build_pnl
+
+    pnl_rows, bs_rows = split_rows(rows)
+    bs_g = normalize_for_reporting(group_balance_sheet_rows(bs_rows))
+    pnl_g = normalize_for_reporting(group_rows(pnl_rows))
+    pnl = build_pnl(pnl_g)
+    bs = build_balance_sheet_format1(bs_g, pnl)
+    assert apply_format1_balance_sheet_suspense(bs) is None
+    assert RE_FORMAT1_SUSPENSE_ACCOUNT not in (bs.get("K. Capital and reserves") or {})
+
+
 def test_trial_balance_export_payload_includes_balance_sheet_suspense():
     rows = [{"name": "X", "balance": 0.0, "classification_type": "deterministic"}]
     sp = {"amount": 42.5, "line_key": RE_FORMAT1_SUSPENSE_ACCOUNT}
@@ -371,4 +458,6 @@ if __name__ == "__main__":
     test_build_retained_earnings_rollup_without_pnl()
     test_contra_accumulated_depreciation_nets_fixed_assets()
     test_bad_debt_provision_reclassified_to_debtors_nets_receivables()
+    test_apply_format1_balance_sheet_suspense_closes_gap()
+    test_trial_balance_export_payload_includes_balance_sheet_suspense()
     print("ok")

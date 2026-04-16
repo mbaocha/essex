@@ -24,6 +24,17 @@ from reporting_utils import (
     format1_retained_iv_closing,
 )
 
+# Schema keys that never have source trial-balance lines (presentation subtotals only).
+_PNL_SCHEMA_COMPUTED_ONLY_KEYS = frozenset(
+    {
+        "gross_profit",
+        "operating_profit",
+        "profit_before_tax",
+        "profit_after_tax",
+        "retained_profit",
+    }
+)
+
 # --- Balance sheet: format1 keys → grouped buckets (unchanged mapping) ---
 
 _FIXED_SUB = {
@@ -62,10 +73,17 @@ _BS_COMPUTED_ONLY = frozenset(
     }
 )
 
-_PNL_LINE_CATEGORY = {
+# Format-1 P&L heading → ``group_rows`` / ``pnl_grouped`` top-level category (detail lines).
+_PNL_FORMAT1_TO_GROUPED_CATEGORY = {
     "Turnover": "revenue",
     "Cost of sales": "cost_of_sales",
     "Administrative expenses": "administrative_expenses",
+    "Distribution costs": "distribution_costs",
+    "Other operating income": "other_operating_income",
+    "Pension costs": "pension_costs",
+    "Interest": "interest",
+    "Tax": "tax",
+    "Dividends": "dividends",
 }
 
 # Thick rule + extra space before row
@@ -90,14 +108,19 @@ _PNL_THIN_SUBTOTAL_LABELS = frozenset(
         "cost of sales",
         "gross profit",
         "administrative expenses",
+        "distribution costs",
+        "other operating income",
+        "pension costs",
+        "profit before tax",
     }
 )  # thin rule above; bold row
 
-# P&L / BS lines always shown in PDF even when amount is zero (presentation totals).
+# P&L lines with no TB detail: computed subtotals (always shown when the row exists in format1).
 _PNL_ALWAYS_SHOW_LABELS = frozenset(
     {
         "gross profit",
         "operating profit",
+        "profit before tax",
         "profit after tax",
     }
 )
@@ -150,17 +173,22 @@ def _is_zero_display(val) -> bool:
         return True
 
 
-def _nonzero_detail_rows(rows: list) -> list:
-    """Account rows to render: drop zero reporting_balance lines (PDF only)."""
-    out = []
-    for row in _sorted_account_rows(rows):
-        if not _is_zero_display(_row_reporting_balance(row)):
-            out.append(row)
-    return out
+def _all_detail_rows(rows: list | None) -> list:
+    """All classified account rows for PDF detail (include zero reporting_balance)."""
+    if not rows:
+        return []
+    return _sorted_account_rows(rows)
 
 
 def _sorted_account_rows(rows: list) -> list:
     return sorted(rows, key=lambda r: (r.get("name") or "").lower())
+
+
+def _account_label_for_row(row: dict) -> str:
+    name = str(row.get("name") or "").strip()
+    if row.get("is_contra_account"):
+        return f"Less: {name}"
+    return name
 
 
 def _rows_for_sub(grouped: dict, cat: str, sub: str) -> list:
@@ -173,14 +201,6 @@ def _rows_for_category(grouped: dict, cat: str) -> list:
     for sub in sorted(subs.keys()):
         out.extend(subs[sub])
     return out
-
-
-def _suppress_single_child_detail(subtotal: float, rows: list) -> bool:
-    """Option A: one account line whose amount matches subtotal → omit detail."""
-    if not rows or len(rows) != 1:
-        return False
-    rb = _row_reporting_balance(rows[0])
-    return round(float(subtotal), 2) == round(rb, 2)
 
 
 def _bs_nested_bucket(parent_key: str, child_key: str):
@@ -500,12 +520,8 @@ def _lbl_bold_xml(plain: str) -> str:
 
 
 def _emit_detail_lines(story, styles, rows: list) -> None:
-    for row in _nonzero_detail_rows(rows):
-        name = str(row.get("name") or "").strip()
-        if row.get("is_contra_account"):
-            label = f"Less: {name}"
-        else:
-            label = name
+    for row in _all_detail_rows(rows):
+        label = _account_label_for_row(row)
         rb = _row_reporting_balance(row)
         story.append(
             _amount_row(
@@ -526,7 +542,7 @@ def _emit_bs_subcategory_with_total(
     grouped: dict,
     bs_format1: dict | None,
 ) -> None:
-    """Subcategory line: header + detail + Total (no duplicate subtotal + components at same level)."""
+    """Subcategory line: header + detail + Total (source TB lines always listed when present)."""
     cat, sub = _bs_nested_bucket(sk, ck)
     if (
         cat == "equity"
@@ -539,27 +555,14 @@ def _emit_bs_subcategory_with_total(
             child_val = format1_retained_iv_closing(cap["IV. Retained earnings"])
     pl_sub = pretty_line_label(ck)
     is_suspense = str(ck).strip() == RE_FORMAT1_SUSPENSE_ACCOUNT
-    amt_f = float(child_val) if child_val is not None else 0.0
     amt_s = format_currency(child_val)
     rows = _rows_for_sub(grouped, cat, sub) if cat and sub else []
-
-    filtered_base = _nonzero_detail_rows(rows)
-    suppress = bool(rows and _suppress_single_child_detail(amt_f, rows))
+    detail = _all_detail_rows(rows)
 
     force_other_breakdown = (
-        cat == "current_assets" and sub == "other" and bool(filtered_base)
+        cat == "current_assets" and sub == "other" and bool(detail)
     )
-
-    if force_other_breakdown:
-        show_breakdown = True
-    else:
-        show_breakdown = bool(rows and filtered_base and not suppress)
-
-    # Retained earnings includes current year profit (P&L),
-    # so breakdown from TB lines would not match total
-    no_tb_breakdown_re = cat == "equity" and sub == "retained_earnings"
-    if no_tb_breakdown_re:
-        show_breakdown = False
+    show_breakdown = (bool(detail) and not is_suspense) or force_other_breakdown
 
     story.append(_rule_line(thick=False))
 
@@ -573,8 +576,7 @@ def _emit_bs_subcategory_with_total(
                 bold_amt=False,
             )
         )
-        if filtered_base:
-            _emit_detail_lines(story, styles, filtered_base)
+        _emit_detail_lines(story, styles, detail)
         story.append(
             _amount_row(
                 styles["g2"],
@@ -605,8 +607,8 @@ def _emit_bs_subcategory_with_total(
                 bold_amt=True,
             )
         )
-    if rows and not suppress and not no_tb_breakdown_re:
-        _emit_detail_lines(story, styles, filtered_base)
+    if detail and not is_suspense:
+        _emit_detail_lines(story, styles, detail)
 
 
 def _is_retained_earnings_iv_block(section_key: str, child_key: str, child_val) -> bool:
@@ -732,11 +734,8 @@ def _should_show_bs_scalar_subcategory(
     cat, sub = _bs_nested_bucket(sk, ck)
     amt_f = float(child_val) if child_val is not None else 0.0
     rows = _rows_for_sub(grouped, cat, sub) if cat and sub else []
-    filtered = _nonzero_detail_rows(rows)
-    if filtered:
+    if rows:
         return True
-    if rows and _suppress_single_child_detail(amt_f, rows):
-        return not _is_zero_display(amt_f)
     return not _is_zero_display(amt_f)
 
 
@@ -754,18 +753,26 @@ def _visible_bs_dict_children(section_val: dict, section_key: str, grouped: dict
 
 
 def _should_show_bs_flat_line(sk: str, section_val, grouped: dict) -> bool:
-    """Flat BS lines: hide zeros except net assets / total assets less current liabilities."""
+    """Flat BS lines: show when any source account maps here, or when the line is non-zero."""
     if sk in _BS_FLAT_ALWAYS_SHOW_KEYS:
         return True
     cat = _FLAT_BS_CATEGORY.get(sk)
-    if cat and _nonzero_detail_rows(_rows_for_category(grouped, cat)):
+    if cat and _rows_for_category(grouped, cat):
         return True
     return not _is_zero_display(section_val)
 
 
-def _should_show_pnl_line(lk: str, line_amt: float) -> bool:
+def _should_show_pnl_line(
+    lk: str,
+    line_amt: float,
+    pnl_grouped: dict | None,
+    format1_key: str,
+) -> bool:
     k = lk.strip().lower()
     if k in _PNL_ALWAYS_SHOW_LABELS:
+        return True
+    cat = _PNL_FORMAT1_TO_GROUPED_CATEGORY.get(format1_key)
+    if cat and _rows_for_category(pnl_grouped or {}, cat):
         return True
     return not _is_zero_display(line_amt)
 
@@ -804,6 +811,10 @@ def _append_balance_sheet(story, styles, bs_format1: dict, bs_grouped: dict | No
                         Paragraph(_lbl_bold_xml(pretty_line_label(ck)), styles["g2"])
                     )
                     if _is_retained_earnings_iv_block(sk, ck, child_val):
+                        re_tb = _rows_for_sub(grouped, "equity", "retained_earnings")
+                        if re_tb:
+                            story.append(Spacer(1, 0.04 * inch))
+                            _emit_detail_lines(story, styles, re_tb)
                         _emit_retained_earnings_movement(story, styles, child_val)
                     else:
                         _walk_nested_bs(child_val, story, styles)
@@ -827,17 +838,12 @@ def _append_balance_sheet(story, styles, bs_format1: dict, bs_grouped: dict | No
         thick = _bs_flat_is_thick(sk)
         cat_flat = _FLAT_BS_CATEGORY.get(sk)
         rows_flat = _rows_for_category(grouped, cat_flat) if cat_flat else []
-        try:
-            flat_val = float(section_val)
-        except (TypeError, ValueError):
-            flat_val = 0.0
         amt_s = format_currency(section_val)
-        filtered_flat = _nonzero_detail_rows(rows_flat)
+        detail_flat = _all_detail_rows(rows_flat)
         use_flat_breakdown = bool(
             cat_flat
             and rows_flat
-            and filtered_flat
-            and not _suppress_single_child_detail(flat_val, rows_flat)
+            and detail_flat
             and sk not in _BS_COMPUTED_ONLY
         )
 
@@ -858,7 +864,7 @@ def _append_balance_sheet(story, styles, bs_format1: dict, bs_grouped: dict | No
                     bold_amt=False,
                 )
             )
-            _emit_detail_lines(story, styles, filtered_flat)
+            _emit_detail_lines(story, styles, detail_flat)
             story.append(
                 _amount_row(
                     styles["body_flat_bold"],
@@ -897,6 +903,9 @@ def _append_balance_sheet(story, styles, bs_format1: dict, bs_grouped: dict | No
         if sk in _BS_COMPUTED_ONLY:
             continue
 
+        if cat_flat and rows_flat:
+            _emit_detail_lines(story, styles, rows_flat)
+
 
 def _append_profit_loss(
     story,
@@ -922,21 +931,17 @@ def _append_profit_loss(
         except (TypeError, ValueError):
             line_amt = 0.0
 
-        if not _should_show_pnl_line(lk, line_amt):
+        if not _should_show_pnl_line(lk, line_amt, grouped, lk):
             continue
 
         pl = pretty_line_label(lk)
         amt_s = format_currency(line_val)
 
         kind = _pnl_line_kind(lk)
-        cat = _PNL_LINE_CATEGORY.get(lk)
+        cat = _PNL_FORMAT1_TO_GROUPED_CATEGORY.get(lk)
         rows = _rows_for_category(grouped, cat) if cat else []
-        filtered = _nonzero_detail_rows(rows)
-        use_breakdown = bool(
-            cat
-            and filtered
-            and not _suppress_single_child_detail(line_amt, rows)
-        )
+        detail = _all_detail_rows(rows)
+        use_breakdown = bool(cat and detail)
 
         if prev_emitted:
             story.append(Spacer(1, 0.06 * inch))
@@ -957,7 +962,7 @@ def _append_profit_loss(
                     bold_amt=False,
                 )
             )
-            _emit_detail_lines(story, styles, filtered)
+            _emit_detail_lines(story, styles, detail)
             story.append(
                 _amount_row(
                     styles["body_flat_bold"],
@@ -1003,6 +1008,173 @@ def _append_profit_loss(
             )
 
 
+def _record_pdf_row_labels(sink: list[str], rows: list | None) -> None:
+    for row in _all_detail_rows(rows or []):
+        sink.append(_account_label_for_row(row))
+
+
+def _collect_labels_bs_subcategory(
+    sk: str,
+    ck: str,
+    child_val,
+    grouped: dict,
+    bs_format1: dict | None,
+    sink: list[str],
+) -> None:
+    """Record TB labels for one BS Roman/letter line; must stay aligned with ``_emit_bs_subcategory_with_total``."""
+    cat, sub = _bs_nested_bucket(sk, ck)
+    if (
+        cat == "equity"
+        and sub == "retained_earnings"
+        and bs_format1
+        and isinstance(bs_format1.get("K. Capital and reserves"), dict)
+    ):
+        cap = bs_format1["K. Capital and reserves"]
+        if "IV. Retained earnings" in cap:
+            child_val = format1_retained_iv_closing(cap["IV. Retained earnings"])
+    is_suspense = str(ck).strip() == RE_FORMAT1_SUSPENSE_ACCOUNT
+    rows = _rows_for_sub(grouped, cat, sub) if cat and sub else []
+    detail = _all_detail_rows(rows)
+    force_other_breakdown = (
+        cat == "current_assets" and sub == "other" and bool(detail)
+    )
+    show_breakdown = (bool(detail) and not is_suspense) or force_other_breakdown
+
+    if show_breakdown:
+        _record_pdf_row_labels(sink, detail)
+        return
+
+    if is_suspense:
+        return
+
+    _record_pdf_row_labels(sink, detail)
+
+
+def collect_pdf_emitted_tb_labels(
+    bs_format1: dict | None,
+    pl_format1: dict | None,
+    bs_grouped: dict | None,
+    pnl_grouped: dict | None,
+) -> list[str]:
+    """
+    Simulate which source trial-balance account labels the PDF body would list
+    (multiset: duplicate names appear once per emitted line).
+    Keep in sync with ``_append_balance_sheet`` / ``_append_profit_loss``.
+    """
+    sink: list[str] = []
+    grouped = bs_grouped if bs_grouped is not None else {}
+    pg = pnl_grouped if pnl_grouped is not None else {}
+    bs = bs_format1 if bs_format1 is not None else {}
+    pl = pl_format1 if pl_format1 is not None else {}
+
+    for section_key, section_val in bs.items():
+        sk = str(section_key)
+        if isinstance(section_val, dict):
+            visible_children = _visible_bs_dict_children(section_val, section_key, grouped)
+            for ck, child_val in visible_children:
+                if isinstance(child_val, dict):
+                    if _is_retained_earnings_iv_block(sk, ck, child_val):
+                        _record_pdf_row_labels(
+                            sink,
+                            _rows_for_sub(grouped, "equity", "retained_earnings"),
+                        )
+                    continue
+                _collect_labels_bs_subcategory(
+                    sk, ck, child_val, grouped, bs_format1, sink
+                )
+            continue
+
+        if not _should_show_bs_flat_line(sk, section_val, grouped):
+            continue
+
+        cat_flat = _FLAT_BS_CATEGORY.get(sk)
+        rows_flat = _rows_for_category(grouped, cat_flat) if cat_flat else []
+        detail_flat = _all_detail_rows(rows_flat)
+        use_flat_breakdown = bool(
+            cat_flat
+            and rows_flat
+            and detail_flat
+            and sk not in _BS_COMPUTED_ONLY
+        )
+
+        if use_flat_breakdown:
+            _record_pdf_row_labels(sink, detail_flat)
+            continue
+
+        if sk in _BS_COMPUTED_ONLY:
+            continue
+
+        if cat_flat and rows_flat:
+            _record_pdf_row_labels(sink, rows_flat)
+
+    for line_key, line_val in pl.items():
+        lk = str(line_key)
+        try:
+            line_amt = float(line_val)
+        except (TypeError, ValueError):
+            line_amt = 0.0
+        if not _should_show_pnl_line(lk, line_amt, pg, lk):
+            continue
+        cat = _PNL_FORMAT1_TO_GROUPED_CATEGORY.get(lk)
+        rows = _rows_for_category(pg, cat) if cat else []
+        detail = _all_detail_rows(rows)
+        use_breakdown = bool(cat and detail)
+        if use_breakdown:
+            _record_pdf_row_labels(sink, detail)
+            continue
+
+    return sink
+
+
+def validate_pdf_tb_source_coverage(
+    rows: list,
+    bs_grouped: dict | None,
+    pnl_grouped: dict | None,
+    bs_format1: dict | None,
+    pl_format1: dict | None,
+) -> list[str]:
+    """
+    Compare classified source trial-balance rows to labels simulated for the PDF.
+    Excludes synthetic rows and schema-only computed headings (no TB accounts).
+    """
+    issues: list[str] = []
+    bg = bs_grouped if bs_grouped is not None else {}
+    pg = pnl_grouped if pnl_grouped is not None else {}
+
+    expected: list[str] = []
+    for g in (pg, bg):
+        for subs in g.values():
+            for lst in subs.values():
+                for r in lst:
+                    if r.get("synthetic"):
+                        continue
+                    if r.get("classification_type") == "synthetic":
+                        continue
+                    cat = (r.get("classification") or {}).get("category")
+                    if cat in _PNL_SCHEMA_COMPUTED_ONLY_KEYS:
+                        continue
+                    expected.append(_account_label_for_row(r))
+
+    emitted = collect_pdf_emitted_tb_labels(bs_format1, pl_format1, bg, pg)
+
+    from collections import Counter
+
+    exp_counts = Counter(expected)
+    em_counts = Counter(emitted)
+    for label, n in sorted(exp_counts.items()):
+        if em_counts[label] < n:
+            issues.append(
+                f"PDF would omit source account line {label!r} "
+                f"({n - em_counts[label]} of {n} not covered)"
+            )
+        elif em_counts[label] > n:
+            issues.append(
+                f"PDF duplicate label {label!r} (emitted {em_counts[label]}, expected {n})"
+            )
+
+    return issues
+
+
 def generate_pdf(
     bs_format1,
     pl_format1,
@@ -1015,11 +1187,10 @@ def generate_pdf(
     """
     Write a financial PDF: metadata header, Balance Sheet, Profit & Loss.
 
-    When ``bs_grouped`` / ``pnl_grouped`` are provided, subtotals are followed
-    by account lines using ``reporting_balance`` (unless a single matching
-    child duplicates the subtotal — omitted per Option A).
-
-    Zero-value rows are omitted in the PDF only (totals and JSON are unchanged).
+    When ``bs_grouped`` / ``pnl_grouped`` are provided, every classified
+    trial-balance account is listed under its section using ``reporting_balance``
+    (including zero-balance lines). Subtotals may precede detail where a heading
+    maps to a grouped category.
     """
     out = Path(output_file)
     out.parent.mkdir(parents=True, exist_ok=True)

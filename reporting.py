@@ -36,13 +36,16 @@ def build_pnl(pnl_grouped):
     admin = sum(totals.get("administrative_expenses", {}).values())
     distribution = sum(totals.get("distribution_costs", {}).values())
     other_income = sum(totals.get("other_operating_income", {}).values())
+    pension = sum(totals.get("pension_costs", {}).values())
 
-    operating_profit = gross_profit - admin - distribution + other_income
+    operating_profit = gross_profit - admin - distribution + other_income - pension
 
     interest = sum(totals.get("interest", {}).values())
     tax = sum(totals.get("tax", {}).values())
+    dividends = sum(totals.get("dividends", {}).values())
 
-    profit_after_tax = operating_profit - interest - tax
+    profit_before_tax = operating_profit - interest
+    profit_after_tax = profit_before_tax - tax
 
     return {
         "revenue": _r2(revenue),
@@ -51,10 +54,13 @@ def build_pnl(pnl_grouped):
         "administrative_expenses": _r2(admin),
         "distribution_costs": _r2(distribution),
         "other_operating_income": _r2(other_income),
+        "pension_costs": _r2(pension),
         "operating_profit": _r2(operating_profit),
         "interest": _r2(interest),
+        "profit_before_tax": _r2(profit_before_tax),
         "tax": _r2(tax),
         "profit_after_tax": _r2(profit_after_tax),
+        "dividends": _r2(dividends),
     }
 
 

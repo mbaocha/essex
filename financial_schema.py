@@ -104,7 +104,7 @@ BALANCE_SHEET_STRUCTURE = {
                 "intercompany loan",
                 "amounts owed by",
                 "investment",
-                "equity",
+                "equity shares",
                 "shares",
                 "holdings",
             ],
@@ -210,17 +210,8 @@ BALANCE_SHEET_STRUCTURE = {
 
     "provisions": {
         _FLAT: {
-            "keywords": ["provision"],
-            "all_match": [
-                ["bad", "debt", "provision"],
-                ["deferred", "tax"],
-            ],
-        },
-    },
-
-    "pensions": {
-        "pension_liabilities": {
             "keywords": [
+                "provision",
                 "pension liability",
                 "pensions payable",
                 "net pension liability",
@@ -228,6 +219,8 @@ BALANCE_SHEET_STRUCTURE = {
                 "pension scheme liability",
             ],
             "all_match": [
+                ["bad", "debt", "provision"],
+                ["deferred", "tax"],
                 ["pension", "payable"],
                 ["pensions", "payable"],
             ],
@@ -266,9 +259,9 @@ BALANCE_SHEET_STRUCTURE = {
                 "balance forward",
             ],
         },
-        "suspense": {
-            "keywords": ["suspense"],
-        },
+        # Suspense is not a valid UK Format 1 balance sheet classification bucket for
+        # source trial balance accounts. Any imbalance is handled only at reporting time
+        # (dynamic Format 1 line + PDF/JSON synthetic row), not via schema rules here.
     },
 }
 
@@ -347,11 +340,10 @@ PROFIT_AND_LOSS_STRUCTURE = {
                 ["bank", "fees"],
                 ["general", "expense"],
                 ["general", "expenses"],
-                ["motor", "depreciation"],
-                ["vehicle", "depreciation"],
                 ["motor", "expense"],
                 ["motor", "expenses"],
                 ["vehicle", "expense"],
+                ["vehicle", "depreciation"],
                 ["vehicle", "expenses"],
                 ["depreciation", "expense"],
                 ["depreciation", "expenses"],
@@ -740,7 +732,8 @@ def _apply_revenue_name_liability_safeguard(rows) -> None:
             continue
         if not _name_suggests_revenue_account(row.get("name", "")):
             continue
-        row["classification"] = {"category": "revenue", "subcategory": "turnover"}
+        row["classification"] = {
+            "category": "revenue", "subcategory": "turnover"}
         row["classification_type"] = "safeguard_revenue"
         row["confidence"] = 1.0
         row["reason"] = "safeguard: income/sales/service in name → revenue (not liability)"
@@ -813,8 +806,10 @@ def classify_rows(
         normalize_account_key,
     )
 
-    op = Path(overrides_path) if overrides_path is not None else DEFAULT_OVERRIDES_PATH
-    up = Path(unknown_accounts_path) if unknown_accounts_path is not None else DEFAULT_UNKNOWN_ACCOUNTS_PATH
+    op = Path(
+        overrides_path) if overrides_path is not None else DEFAULT_OVERRIDES_PATH
+    up = Path(
+        unknown_accounts_path) if unknown_accounts_path is not None else DEFAULT_UNKNOWN_ACCOUNTS_PATH
 
     overrides = load_overrides(op)
     taxonomy = extract_taxonomy()
@@ -835,7 +830,8 @@ def classify_rows(
 
         if key in overrides:
             raw = overrides[key]
-            cls = {k: v for k, v in raw.items() if k in ("category", "subcategory", "account_type")}
+            cls = {k: v for k, v in raw.items() if k in (
+                "category", "subcategory", "account_type")}
             payload = {
                 "category": cls.get("category"),
                 "subcategory": cls.get("subcategory"),
@@ -859,7 +855,8 @@ def classify_rows(
                 row.pop("rule_classification", None)
                 row.pop("llm_failure_reason", None)
                 continue
-            print(f"[overrides] invalid entry for key {key!r}: {err}; using rules/LLM")
+            print(
+                f"[overrides] invalid entry for key {key!r}: {err}; using rules/LLM")
 
         hybrid = classify_account_hybrid(row["name"], schema)
         row["classification"] = hybrid["classification"]
@@ -929,7 +926,8 @@ def classify_rows(
             if vok:
                 llm_to_persist[k] = slim
             else:
-                print(f"[classification] skip persisting LLM for {k!r}: {verr}")
+                print(
+                    f"[classification] skip persisting LLM for {k!r}: {verr}")
         if llm_to_persist:
             merge_llm_suggestions(op, llm_to_persist)
 

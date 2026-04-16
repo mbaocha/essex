@@ -1,0 +1,34 @@
+PDF report: computed / synthetic lines excluded from TB coverage checks
+=======================================================================
+
+The validation ``validate_pdf_tb_source_coverage`` compares classified
+trial-balance rows to account lines simulated for the PDF. The following are
+not required to correspond to source TB accounts:
+
+Balance sheet
+-------------
+- "F. Net current assets (liabilities)" and "G. Total assets less current
+  liabilities" — derived from other format-1 lines.
+- Format-1 suspense line "V. Suspense account" (and its banner/footnotes) —
+  added only when assets ≠ liabilities + equity; not from source TB.
+- Under "IV. Retained earnings", the movement lines:
+  - Retained earnings brought forward
+  - Profit / (Loss) for the year
+  - Closing retained earnings
+  These articulate retained earnings with P&L; they are not separate TB names.
+
+Profit and loss
+---------------
+- Gross profit — revenue minus cost of sales.
+- Operating profit — after admin, distribution, other operating income, and
+  pension costs per ``build_pnl``.
+- Profit before tax — operating profit minus interest.
+- Profit after tax — profit before tax minus tax.
+
+Schema keys that never carry TB detail (no accounts classified there):
+gross_profit, operating_profit, profit_before_tax, profit_after_tax,
+retained_profit.
+
+Export-only synthetic trial-balance rows (e.g. JSON export for suspense)
+with ``classification_type == "synthetic"`` or ``synthetic: true`` are excluded
+from the coverage check.

@@ -11,7 +11,7 @@ from classification_overrides import normalize_account_key
 from financial_schema import CLASSIFICATION_SCHEMA, classify_rows
 from metadata import extract_metadata
 from reporting import build_pnl, build_statements
-from pdf_report import generate_pdf
+from pdf_report import generate_pdf, validate_pdf_tb_source_coverage
 from reporting_validation import (
     log_balance_sheet_balance_status,
     log_extended_balance_sheet_debug,
@@ -743,6 +743,19 @@ def run_pipeline(pdf_path):
         bs_grouped, pnl_totals, bs_format1, pnl_grouped
     )
     log_statement_validation(stmt_errs, stmt_warns, log=pl)
+
+    pdf_cov = validate_pdf_tb_source_coverage(
+        rows,
+        bs_grouped,
+        pnl_grouped,
+        bs_format1,
+        pnl_format1,
+    )
+    log_reporting_warnings(
+        pdf_cov,
+        label="PDF trial-balance coverage (source rows vs PDF)",
+        log=pl,
+    )
 
     pdf_report_path = _OUTPUT_DIR / f"{Path(pdf_path).stem}_report.pdf"
     generate_pdf(

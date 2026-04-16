@@ -60,11 +60,14 @@ _SURPLUS_TOL = 0.02
 
 def bs_surplus_before_pat_equity_addon(grouped) -> float:
     """
-    Assets - Liabilities - Equity (trial balance equity accounts only).
+    Assets − Liabilities − Equity using **reporting** balances on ``grouped`` rows.
 
-    If this is ~0, the TB already articulates the balance sheet identity and PAT is
-    already in equity (typically closing retained earnings). If it is ~PAT, PAT from
-    the P&L must be added once to equity (legacy roll-up).
+    ``grouped`` should be output of ``normalize_for_reporting`` so liabilities and
+    equity use signed ``raw_balance`` conventions (not per-row ``abs``), preserving
+    offsetting entries and the trial-balance identity in display space.
+
+    If this is ~0, PAT is already reflected in equity TB lines. If it is ~PAT, PAT
+    from the P&L must be added once to retained (legacy roll-up).
     """
     assets = (
         sum_cat(grouped, "fixed_assets")
@@ -87,9 +90,14 @@ def infer_pat_already_in_tb_retained(grouped, pat: float) -> bool:
     """
     Infer whether current-year PAT is already included in the retained earnings TB line.
 
-    Uses the same totals as the balance-sheet equation. When PAT is negligible, always
-    False (additive model). Otherwise: surplus ~0 => in TB; surplus ~PAT => add PAT once.
-    If neither matches within tolerance, default False (legacy additive behaviour).
+    Uses ``bs_surplus_before_pat_equity_addon``, which aggregates **reporting** balances
+    built from signed trial-balance ``raw_balance`` (credit-style BS categories use ``-raw``,
+    assets use ``raw``, contra-assets use ``-abs(raw)``). That preserves economic netting
+    (e.g. offsetting equity legs, creditor debits vs credits) so surplus is not distorted
+    by per-row ``abs``.
+
+    When PAT is negligible, always False (additive model). Otherwise: surplus ~0 => in TB;
+    surplus ~PAT => add PAT once. If neither matches within tolerance, default False.
     """
     pat = _r(float(pat))
     if abs(pat) <= _SURPLUS_TOL:
@@ -157,10 +165,32 @@ def is_contra_account_row(name: str, category: str) -> bool:
     return any(marker in n for marker in _CONTRA_NAME_MARKERS)
 
 
-def _reporting_balance_from_raw(raw: float, is_contra: bool) -> float:
+# Balance-sheet categories where credits are stored as negative raw balances (QBO-style).
+# Presentation uses ``-raw`` so credit balances become positive magnitudes and offsetting
+# debits/credits net correctly (unlike per-row ``abs``, which inflates both legs).
+_BS_CREDIT_PRESENTATION_CATEGORIES = frozenset(
+    {
+        "current_liabilities",
+        "noncurrent_liabilities",
+        "provisions",
+        "pensions",
+        "accruals_deferred_income",
+        "equity",
+    }
+)
+
+
+def _reporting_balance_from_raw(
+    raw: float, is_contra: bool, category: str | None = None
+) -> float:
     r = float(raw)
     if is_contra:
         return _r(-abs(r))
+    cat = category or ""
+    if cat in _BS_CREDIT_PRESENTATION_CATEGORIES:
+        return _r(-r)
+    if cat in BALANCE_SHEET_CATEGORIES:
+        return _r(r)
     return _r(abs(r))
 
 
@@ -169,6 +199,11 @@ def normalize_for_reporting(grouped_data: dict) -> dict:
     Return a new grouped structure with presentation ``balance`` on row copies.
     ``raw_balance`` on each copy is preserved from the source row; original row
     dicts are not mutated.
+
+    Balance sheet: debit-nature categories (e.g. assets) keep signed ``raw``;
+    credit-nature categories (liabilities, equity, provisions, …) use ``-raw`` so
+    totals match the trial-balance identity in UK-style display space. Contra-asset
+    rows still use ``-abs(raw)``. P&L categories continue to use magnitudes (``abs``).
     """
     out: dict = {}
     for cat, subs in grouped_data.items():
@@ -182,7 +217,7 @@ def normalize_for_reporting(grouped_data: dict) -> dict:
                 name = r.get("name") or ""
                 is_contra = is_contra_account_row(name, cat)
                 row_copy["is_contra_account"] = is_contra
-                nb = _reporting_balance_from_raw(raw, is_contra)
+                nb = _reporting_balance_from_raw(raw, is_contra, cat)
                 row_copy["balance"] = nb
                 row_copy["reporting_balance"] = nb
                 norm_rows.append(row_copy)
@@ -309,13 +344,26 @@ def build_balance_sheet_format1(grouped, pnl=None):
 
 
 def build_pnl_format1(pnl):
+    """
+    Ordered UK-style P&L lines for PDF. Keys match ``pdf_report`` presentation mapping.
+
+    Computed-only lines (no TB detail) are: Gross profit, Operating profit,
+    Profit before tax, Profit after tax. All other keys map to grouped P&L categories.
+    """
     return {
         "Turnover": pnl.get("revenue", 0),
         "Cost of sales": pnl.get("cost_of_sales", 0),
         "Gross profit": pnl.get("gross_profit", 0),
         "Administrative expenses": pnl.get("administrative_expenses", 0),
+        "Distribution costs": pnl.get("distribution_costs", 0),
+        "Other operating income": pnl.get("other_operating_income", 0),
+        "Pension costs": pnl.get("pension_costs", 0),
         "Operating profit": pnl.get("operating_profit", 0),
+        "Interest": pnl.get("interest", 0),
+        "Profit before tax": pnl.get("profit_before_tax", 0),
+        "Tax": pnl.get("tax", 0),
         "Profit after tax": pnl.get("profit_after_tax", 0),
+        "Dividends": pnl.get("dividends", 0),
     }
 
 

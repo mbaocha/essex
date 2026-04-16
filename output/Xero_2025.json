@@ -1,0 +1,612 @@
+{
+  "metadata": {
+    "company_name": "Lucky Landscapes Ltd",
+    "report_date": "As at 31 March 2025",
+    "report_type": "trial_balance"
+  },
+  "trial_balance": [
+    {
+      "code": "200",
+      "name": "Sales",
+      "balance": -636258.35,
+      "raw_balance": -636258.35,
+      "classification": {
+        "category": "revenue",
+        "subcategory": "turnover"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['sales']) \u2192 revenue.turnover"
+    },
+    {
+      "code": "315",
+      "name": "Hire of Equipment",
+      "balance": 16671.13,
+      "raw_balance": 16671.13,
+      "classification": {
+        "category": "cost_of_sales",
+        "subcategory": "direct_costs"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['hire of equipment', 'hire']) \u2192 cost_of_sales.direct_costs"
+    },
+    {
+      "code": "320",
+      "name": "Direct Wages",
+      "balance": 180000.0,
+      "raw_balance": 180000.0,
+      "classification": {
+        "category": "cost_of_sales",
+        "subcategory": "direct_costs"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['direct wages']) \u2192 cost_of_sales.direct_costs"
+    },
+    {
+      "code": "325",
+      "name": "Direct Expenses",
+      "balance": 246804.09,
+      "raw_balance": 246804.09,
+      "classification": {
+        "category": "cost_of_sales",
+        "subcategory": "direct_costs"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['direct expenses']) \u2192 cost_of_sales.direct_costs"
+    },
+    {
+      "code": "400",
+      "name": "Advertising & Marketing",
+      "balance": 1000.0,
+      "raw_balance": 1000.0,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['marketing', 'advertising']) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "401",
+      "name": "Audit & Accountancy fees",
+      "balance": 2200.0,
+      "raw_balance": 2200.0,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['audit', 'accountancy']) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "404",
+      "name": "Bank Fees",
+      "balance": 117.0,
+      "raw_balance": 117.0,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (all_match=[['bank', 'fee'], ['bank', 'fees']]) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "416",
+      "name": "Depreciation Expense",
+      "balance": 16313.0,
+      "raw_balance": 16313.0,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (all_match=[['depreciation', 'expense']]; keywords=['depreciation expense']) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "424",
+      "name": "Entertainment - 0%",
+      "balance": 483.82,
+      "raw_balance": 483.82,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "entertainment_expenses"
+      },
+      "classification_type": "llm",
+      "confidence": 1.0,
+      "rule_classification": {
+        "category": "unknown"
+      },
+      "reason": "matched keyword 'entertainment' \u2192 category 'administrative_expenses' and subcategory 'entertainment_expenses'"
+    },
+    {
+      "code": "429",
+      "name": "General Expenses",
+      "balance": 13.0,
+      "raw_balance": 13.0,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (all_match=[['general', 'expense'], ['general', 'expenses']]; keywords=['general expenses']) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "433",
+      "name": "Insurance",
+      "balance": 1463.38,
+      "raw_balance": 1463.38,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['insurance']) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "437",
+      "name": "Interest Paid",
+      "balance": 742.74,
+      "raw_balance": 742.74,
+      "classification": {
+        "category": "interest",
+        "subcategory": "interest_payable"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (all_match=[['interest', 'paid']]; keywords=['interest paid']) \u2192 interest.interest_payable"
+    },
+    {
+      "code": "441",
+      "name": "Legal Expenses",
+      "balance": 3000.0,
+      "raw_balance": 3000.0,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (all_match=[['legal', 'expense'], ['legal', 'expenses']]; keywords=['legal']) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "449",
+      "name": "Motor Vehicle Expenses",
+      "balance": 7493.09,
+      "raw_balance": 7493.09,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (all_match=[['motor', 'expense'], ['motor', 'expenses'], ['vehicle', 'expense'], ['vehicle', 'expenses']]; keywords=['vehicle expenses']) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "461",
+      "name": "Printing & Stationery",
+      "balance": 462.3,
+      "raw_balance": 462.3,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['printing', 'stationery']) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "463",
+      "name": "IT Software and Consumables",
+      "balance": 570.04,
+      "raw_balance": 570.04,
+      "classification": {
+        "category": "fixed_assets",
+        "subcategory": "intangible_assets"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['software']) \u2192 fixed_assets.intangible_assets"
+    },
+    {
+      "code": "469",
+      "name": "Rent",
+      "balance": 48000.0,
+      "raw_balance": 48000.0,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['rent']) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "473",
+      "name": "Repairs & Maintenance",
+      "balance": 3440.0,
+      "raw_balance": 3440.0,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['maintenance', 'repair']) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "477",
+      "name": "Salaries",
+      "balance": 28500.0,
+      "raw_balance": 28500.0,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "staff_costs"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['salaries']) \u2192 administrative_expenses.staff_costs"
+    },
+    {
+      "code": "478",
+      "name": "Directors' Remuneration",
+      "balance": 12570.0,
+      "raw_balance": 12570.0,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "staff_costs"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['remuneration']) \u2192 administrative_expenses.staff_costs"
+    },
+    {
+      "code": "479",
+      "name": "Employers National Insurance",
+      "balance": 22972.8,
+      "raw_balance": 22972.8,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "staff_costs"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['national insurance']) \u2192 administrative_expenses.staff_costs"
+    },
+    {
+      "code": "482",
+      "name": "Pensions Costs",
+      "balance": 11053.56,
+      "raw_balance": 11053.56,
+      "classification": {
+        "category": "pension_costs",
+        "subcategory": "pension_costs"
+      },
+      "classification_type": "llm",
+      "confidence": 1.0,
+      "rule_classification": {
+        "category": "unknown"
+      },
+      "reason": "matched keyword 'Pensions Costs' \u2192 category 'pension_costs'"
+    },
+    {
+      "code": "489",
+      "name": "Telephone & Internet",
+      "balance": 505.98,
+      "raw_balance": 505.98,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['telephone', 'internet']) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "492",
+      "name": "Hotels",
+      "balance": 338.77,
+      "raw_balance": 338.77,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['hotels']) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "493",
+      "name": "Travel - National",
+      "balance": 333.33,
+      "raw_balance": 333.33,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['travel']) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "495",
+      "name": "Flights",
+      "balance": 248.45,
+      "raw_balance": 248.45,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['flights']) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "496",
+      "name": "Travel Meals",
+      "balance": 312.78,
+      "raw_balance": 312.78,
+      "classification": {
+        "category": "administrative_expenses",
+        "subcategory": "operating_expenses"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['travel']) \u2192 administrative_expenses.operating_expenses"
+    },
+    {
+      "code": "610",
+      "name": "Accounts Receivable",
+      "balance": 110460.0,
+      "raw_balance": 110460.0,
+      "classification": {
+        "category": "current_assets",
+        "subcategory": "debtors"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['accounts receivable', 'receivable']) \u2192 current_assets.debtors"
+    },
+    {
+      "code": "620",
+      "name": "Prepayments",
+      "balance": 1373.42,
+      "raw_balance": 1373.42,
+      "classification": {
+        "category": "prepayments_accrued_income"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['prepayment', 'prepayments']) \u2192 prepayments_accrued_income"
+    },
+    {
+      "code": "650",
+      "name": "Business Current Account",
+      "balance": 42761.39,
+      "raw_balance": 42761.39,
+      "classification": {
+        "category": "current_assets",
+        "subcategory": "cash"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['current account']) \u2192 current_assets.cash"
+    },
+    {
+      "code": "651",
+      "name": "Business Savings Account",
+      "balance": 7500.0,
+      "raw_balance": 7500.0,
+      "classification": {
+        "category": "current_assets",
+        "subcategory": "cash"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['savings account']) \u2192 current_assets.cash"
+    },
+    {
+      "code": "720",
+      "name": "Computer Equipment",
+      "balance": 4500.0,
+      "raw_balance": 4500.0,
+      "classification": {
+        "category": "fixed_assets",
+        "subcategory": "tangible_assets"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['equipment']) \u2192 fixed_assets.tangible_assets"
+    },
+    {
+      "code": "721",
+      "name": "Less Accumulated Depreciation on Computer Equipment",
+      "balance": -2000.0,
+      "raw_balance": -2000.0,
+      "classification": {
+        "category": "fixed_assets",
+        "subcategory": "tangible_assets"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['equipment', 'accumulated depreciation', 'depreciation on', 'less accumulated depreciation']) \u2192 fixed_assets.tangible_assets"
+    },
+    {
+      "code": "760",
+      "name": "Motor Vehicles",
+      "balance": 48000.0,
+      "raw_balance": 48000.0,
+      "classification": {
+        "category": "fixed_assets",
+        "subcategory": "tangible_assets"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (all_match=[['motor', 'vehicles']]; keywords=['motor vehicles']) \u2192 fixed_assets.tangible_assets"
+    },
+    {
+      "code": "761",
+      "name": "Less Accumulated Depreciation on Motor Vehicles",
+      "balance": -12000.0,
+      "raw_balance": -12000.0,
+      "classification": {
+        "category": "fixed_assets",
+        "subcategory": "tangible_assets"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (all_match=[['motor', 'vehicles']]; keywords=['accumulated depreciation', 'depreciation on', 'less accumulated depreciation', 'motor vehicles']) \u2192 fixed_assets.tangible_assets"
+    },
+    {
+      "code": "764",
+      "name": "Plant and Machinery",
+      "balance": 15000.0,
+      "raw_balance": 15000.0,
+      "classification": {
+        "category": "fixed_assets",
+        "subcategory": "tangible_assets"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['machinery', 'plant']) \u2192 fixed_assets.tangible_assets"
+    },
+    {
+      "code": "765",
+      "name": "Less Accumulated Depreciation on Plant and Machinery",
+      "balance": -6563.0,
+      "raw_balance": -6563.0,
+      "classification": {
+        "category": "fixed_assets",
+        "subcategory": "tangible_assets"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['machinery', 'plant', 'accumulated depreciation', 'depreciation on', 'less accumulated depreciation']) \u2192 fixed_assets.tangible_assets"
+    },
+    {
+      "code": "800",
+      "name": "Accounts Payable",
+      "balance": -56371.93,
+      "raw_balance": -56371.93,
+      "classification": {
+        "category": "current_liabilities"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['accounts payable', 'payable']) \u2192 current_liabilities"
+    },
+    {
+      "code": "805",
+      "name": "Accruals",
+      "balance": -3000.0,
+      "raw_balance": -3000.0,
+      "classification": {
+        "category": "accruals_deferred_income"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['accrual', 'accruals']) \u2192 accruals_deferred_income"
+    },
+    {
+      "code": "820",
+      "name": "VAT",
+      "balance": -19975.69,
+      "raw_balance": -19975.69,
+      "classification": {
+        "category": "current_liabilities"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['vat']) \u2192 current_liabilities"
+    },
+    {
+      "code": "825",
+      "name": "PAYE Payable",
+      "balance": -5771.9,
+      "raw_balance": -5771.9,
+      "classification": {
+        "category": "current_liabilities"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['payable', 'paye']) \u2192 current_liabilities"
+    },
+    {
+      "code": "835",
+      "name": "Directors' Loan Account",
+      "balance": -43400.0,
+      "raw_balance": -43400.0,
+      "classification": {
+        "category": "noncurrent_liabilities"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['loan', 'loan account']) \u2192 noncurrent_liabilities"
+    },
+    {
+      "code": "858",
+      "name": "Pensions Payable",
+      "balance": -921.13,
+      "raw_balance": -921.13,
+      "classification": {
+        "category": "provisions"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (all_match=[['pension', 'payable'], ['pensions', 'payable']]; keywords=['pensions payable']) \u2192 provisions"
+    },
+    {
+      "code": "910",
+      "name": "Hire Purchase Loan",
+      "balance": -44527.42,
+      "raw_balance": -44527.42,
+      "classification": {
+        "category": "noncurrent_liabilities"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['loan', 'hire purchase']) \u2192 noncurrent_liabilities"
+    },
+    {
+      "code": "950",
+      "name": "Capital - x,xxx Ordinary Shares",
+      "balance": -1000.0,
+      "raw_balance": -1000.0,
+      "classification": {
+        "category": "equity",
+        "subcategory": "share_capital"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['ordinary shares', 'capital']) \u2192 equity.share_capital"
+    },
+    {
+      "code": "960",
+      "name": "Retained Earnings",
+      "balance": -3414.65,
+      "raw_balance": -3414.65,
+      "classification": {
+        "category": "equity",
+        "subcategory": "retained_earnings"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['retained earnings']) \u2192 equity.retained_earnings"
+    }
+  ],
+  "retained_earnings": {
+    "raw": 3414.65,
+    "profit_after_tax": 31219.13,
+    "closing": 34633.78,
+    "brought_forward": 3414.65,
+    "pat_already_in_tb_retained": false
+  }
+}

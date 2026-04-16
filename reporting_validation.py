@@ -27,20 +27,27 @@ def validate_pnl_arithmetic(pnl: dict) -> list[str]:
     admin = pnl.get("administrative_expenses", 0)
     dist = pnl.get("distribution_costs", 0)
     oi = pnl.get("other_operating_income", 0)
+    pension = pnl.get("pension_costs", 0)
     op = pnl.get("operating_profit", 0)
-    if _r(gp - admin - dist + oi) != _r(op):
+    if _r(gp - admin - dist + oi - pension) != _r(op):
         issues.append(
-            f"P&L: operating_profit {_r(op)} != gross - admin - distribution + other_income "
-            f"(expected {_r(gp - admin - dist + oi)})"
+            f"P&L: operating_profit {_r(op)} != gross - admin - distribution + other_income - pension_costs "
+            f"(expected {_r(gp - admin - dist + oi - pension)})"
         )
 
     intr = pnl.get("interest", 0)
     tax = pnl.get("tax", 0)
+    pbt = pnl.get("profit_before_tax", 0)
     pat = pnl.get("profit_after_tax", 0)
-    if _r(op - intr - tax) != _r(pat):
+    if _r(op - intr) != _r(pbt):
         issues.append(
-            f"P&L: profit_after_tax {_r(pat)} != operating_profit - interest - tax "
-            f"(expected {_r(op - intr - tax)})"
+            f"P&L: profit_before_tax {_r(pbt)} != operating_profit - interest "
+            f"(expected {_r(op - intr)})"
+        )
+    if _r(pbt - tax) != _r(pat):
+        issues.append(
+            f"P&L: profit_after_tax {_r(pat)} != profit_before_tax - tax "
+            f"(expected {_r(pbt - tax)})"
         )
     return issues
 

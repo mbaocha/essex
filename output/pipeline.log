@@ -1,0 +1,966 @@
+2026-04-15 05:32:52,168 DEBUG Pensions: 0
+2026-04-15 05:32:52,175 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:32:52,175 DEBUG Profit After Tax (PAT): 100.0
+2026-04-15 05:32:52,175 DEBUG Discrepancy (L+E - A): 100.0
+2026-04-15 05:33:21,273 DEBUG Pensions: 0
+2026-04-15 05:33:21,274 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:33:21,274 DEBUG Profit After Tax (PAT): 10250.36
+2026-04-15 05:33:21,275 DEBUG Discrepancy (L+E - A): 33377.9
+2026-04-15 05:33:21,390 DEBUG Pensions: 0
+2026-04-15 05:33:21,391 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:33:21,392 DEBUG Profit After Tax (PAT): -100.0
+2026-04-15 05:33:21,392 DEBUG Discrepancy (L+E - A): 17800.0
+2026-04-15 05:33:29,551 DEBUG Pensions: 796.13
+2026-04-15 05:33:29,555 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:33:29,555 DEBUG Profit After Tax (PAT): 13264.61
+2026-04-15 05:33:29,556 DEBUG Discrepancy (L+E - A): 9553.560000000012
+2026-04-15 05:33:33,769 DEBUG Pensions: 921.13
+2026-04-15 05:33:33,770 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:33:33,770 DEBUG Profit After Tax (PAT): 30272.69
+2026-04-15 05:33:33,771 DEBUG Discrepancy (L+E - A): -12946.440000000031
+2026-04-15 05:40:32,679 DEBUG Pensions: 0
+2026-04-15 05:40:32,680 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:40:32,681 DEBUG Profit After Tax (PAT): 10250.36
+2026-04-15 05:40:32,681 DEBUG Discrepancy (L+E - A): 33377.9
+2026-04-15 05:40:32,789 DEBUG Pensions: 0
+2026-04-15 05:40:32,789 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:40:32,790 DEBUG Profit After Tax (PAT): -100.0
+2026-04-15 05:40:32,790 DEBUG Discrepancy (L+E - A): 17800.0
+2026-04-15 05:40:39,819 DEBUG Pensions: 796.13
+2026-04-15 05:40:39,819 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:40:39,820 DEBUG Profit After Tax (PAT): 13264.61
+2026-04-15 05:40:39,820 DEBUG Discrepancy (L+E - A): 9553.560000000012
+2026-04-15 05:40:43,024 DEBUG Pensions: 921.13
+2026-04-15 05:40:43,025 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:40:43,026 DEBUG Profit After Tax (PAT): 30272.69
+2026-04-15 05:40:43,026 DEBUG Discrepancy (L+E - A): -12946.440000000031
+2026-04-15 05:42:11,149 DEBUG Pensions: 0
+2026-04-15 05:42:11,149 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:42:11,150 DEBUG Profit After Tax (PAT): 10250.36
+2026-04-15 05:42:11,150 DEBUG Discrepancy (L+E - A): 33377.9
+2026-04-15 05:42:11,248 DEBUG Pensions: 0
+2026-04-15 05:42:11,249 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:42:11,249 DEBUG Profit After Tax (PAT): -100.0
+2026-04-15 05:42:11,250 DEBUG Discrepancy (L+E - A): 17800.0
+2026-04-15 05:42:18,325 DEBUG Pensions: 796.13
+2026-04-15 05:42:18,326 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:42:18,327 DEBUG Profit After Tax (PAT): 13264.61
+2026-04-15 05:42:18,327 DEBUG Discrepancy (L+E - A): 9553.560000000012
+2026-04-15 05:42:21,154 DEBUG Pensions: 921.13
+2026-04-15 05:42:21,154 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:42:21,155 DEBUG Profit After Tax (PAT): 30272.69
+2026-04-15 05:42:21,155 DEBUG Discrepancy (L+E - A): -12946.440000000031
+2026-04-15 05:45:43,603 DEBUG Pensions: 0
+2026-04-15 05:45:43,604 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:45:43,604 DEBUG Profit After Tax (PAT): 10250.36
+2026-04-15 05:45:43,605 DEBUG Discrepancy (L+E - A): 33377.9
+2026-04-15 05:45:43,605 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 37815.96
+2026-04-15 05:45:43,605 DEBUG Trial Balance current_assets only: 37815.96
+2026-04-15 05:45:43,606 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 05:45:43,606 DEBUG Trial Balance Pensions: 0.0
+2026-04-15 05:45:43,606 DEBUG Profit After Tax (PAT): 10250.36
+2026-04-15 05:45:43,607 DEBUG Raw Retained Earnings in Trial Balance: 34671.71
+2026-04-15 05:45:43,607 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 60943.5
+2026-04-15 05:45:43,607 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 6271.79
+2026-04-15 05:45:43,608 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 64922.07
+2026-04-15 05:45:43,608 DEBUG Trial Balance Liabilities + Equity (full, for equation): 71193.86
+2026-04-15 05:45:43,608 DEBUG Format1 Total Assets (B+C+D): 37815.96
+2026-04-15 05:45:43,609 DEBUG Format1 Total Liabilities (E+H+I+J): 6271.79
+2026-04-15 05:45:43,609 DEBUG Format1 Total Equity (K): 64922.07
+2026-04-15 05:45:43,609 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 71193.86
+2026-04-15 05:45:43,609 DEBUG Format1 (E+H+I+K only, omits J accruals): 71193.86
+2026-04-15 05:45:43,610 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): 33377.9
+2026-04-15 05:45:43,610 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 05:45:43,610 DEBUG Format1 section B (Fixed assets) total: 0.0
+2026-04-15 05:45:43,611 DEBUG Format1 line E (creditors within one year): 6271.79
+2026-04-15 05:45:43,611 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-15 05:45:43,715 DEBUG Pensions: 0
+2026-04-15 05:45:43,716 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:45:43,716 DEBUG Profit After Tax (PAT): -100.0
+2026-04-15 05:45:43,716 DEBUG Discrepancy (L+E - A): 17800.0
+2026-04-15 05:45:43,717 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 37915.96
+2026-04-15 05:45:43,717 DEBUG Trial Balance current_assets only: 37915.96
+2026-04-15 05:45:43,717 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 05:45:43,718 DEBUG Trial Balance Pensions: 0.0
+2026-04-15 05:45:43,718 DEBUG Profit After Tax (PAT): -100.0
+2026-04-15 05:45:43,718 DEBUG Raw Retained Earnings in Trial Balance: 29544.17
+2026-04-15 05:45:43,719 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 55815.96
+2026-04-15 05:45:43,719 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 6271.79
+2026-04-15 05:45:43,719 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 49444.17
+2026-04-15 05:45:43,720 DEBUG Trial Balance Liabilities + Equity (full, for equation): 55715.96
+2026-04-15 05:45:43,720 DEBUG Format1 Total Assets (B+C+D): 37915.96
+2026-04-15 05:45:43,720 DEBUG Format1 Total Liabilities (E+H+I+J): 6271.79
+2026-04-15 05:45:43,721 DEBUG Format1 Total Equity (K): 49444.17
+2026-04-15 05:45:43,721 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 55715.96
+2026-04-15 05:45:43,721 DEBUG Format1 (E+H+I+K only, omits J accruals): 55715.96
+2026-04-15 05:45:43,721 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): 17800.0
+2026-04-15 05:45:43,722 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 05:45:43,722 DEBUG Format1 section B (Fixed assets) total: 0.0
+2026-04-15 05:45:43,722 DEBUG Format1 line E (creditors within one year): 6271.79
+2026-04-15 05:45:43,722 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-15 05:45:51,437 DEBUG Pensions: 796.13
+2026-04-15 05:45:51,438 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:45:51,438 DEBUG Profit After Tax (PAT): 13264.61
+2026-04-15 05:45:51,439 DEBUG Discrepancy (L+E - A): 9553.560000000012
+2026-04-15 05:45:51,439 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 124859.85
+2026-04-15 05:45:51,440 DEBUG Trial Balance current_assets only: 110940.03
+2026-04-15 05:45:51,440 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 05:45:51,440 DEBUG Trial Balance Pensions: 796.13
+2026-04-15 05:45:51,441 DEBUG Profit After Tax (PAT): 13264.61
+2026-04-15 05:45:51,441 DEBUG Raw Retained Earnings in Trial Balance: 0.0
+2026-04-15 05:45:51,441 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 117352.67
+2026-04-15 05:45:51,442 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 120148.8
+2026-04-15 05:45:51,442 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 14264.61
+2026-04-15 05:45:51,442 DEBUG Trial Balance Liabilities + Equity (full, for equation): 134413.41
+2026-04-15 05:45:51,443 DEBUG Format1 Total Assets (B+C+D): 124859.85
+2026-04-15 05:45:51,443 DEBUG Format1 Total Liabilities (E+H+I+J): 119352.67
+2026-04-15 05:45:51,443 DEBUG Format1 Total Equity (K): 14264.61
+2026-04-15 05:45:51,443 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 133617.28
+2026-04-15 05:45:51,444 DEBUG Format1 (E+H+I+K only, omits J accruals): 130617.28
+2026-04-15 05:45:51,444 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): 8757.43
+2026-04-15 05:45:51,444 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 05:45:51,445 DEBUG Format1 section B (Fixed assets) total: 12546.4
+2026-04-15 05:45:51,445 DEBUG Format1 line E (creditors within one year): 42652.67
+2026-04-15 05:45:51,445 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-15 05:46:00,189 DEBUG Pensions: 921.13
+2026-04-15 05:46:00,190 DEBUG Called-up share capital not paid: 0
+2026-04-15 05:46:00,190 DEBUG Profit After Tax (PAT): 30272.69
+2026-04-15 05:46:00,191 DEBUG Discrepancy (L+E - A): -12946.440000000031
+2026-04-15 05:46:00,191 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 221601.85
+2026-04-15 05:46:00,192 DEBUG Trial Balance current_assets only: 160721.39
+2026-04-15 05:46:00,192 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 05:46:00,193 DEBUG Trial Balance Pensions: 921.13
+2026-04-15 05:46:00,193 DEBUG Profit After Tax (PAT): 30272.69
+2026-04-15 05:46:00,193 DEBUG Raw Retained Earnings in Trial Balance: 3414.65
+2026-04-15 05:46:00,194 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 174461.59
+2026-04-15 05:46:00,194 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 173968.07
+2026-04-15 05:46:00,194 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 34687.34
+2026-04-15 05:46:00,195 DEBUG Trial Balance Liabilities + Equity (full, for equation): 208655.41
+2026-04-15 05:46:00,195 DEBUG Format1 Total Assets (B+C+D): 221601.85
+2026-04-15 05:46:00,195 DEBUG Format1 Total Liabilities (E+H+I+J): 173046.94
+2026-04-15 05:46:00,196 DEBUG Format1 Total Equity (K): 34687.34
+2026-04-15 05:46:00,196 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 207734.28
+2026-04-15 05:46:00,196 DEBUG Format1 (E+H+I+K only, omits J accruals): 204734.28
+2026-04-15 05:46:00,197 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): -13867.57
+2026-04-15 05:46:00,197 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 05:46:00,197 DEBUG Format1 section B (Fixed assets) total: 59507.04
+2026-04-15 05:46:00,198 DEBUG Format1 line E (creditors within one year): 82119.52
+2026-04-15 05:46:00,198 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-15 06:21:20,213 DEBUG Pensions: 0
+2026-04-15 06:21:20,214 DEBUG Called-up share capital not paid: 0
+2026-04-15 06:21:20,214 DEBUG Profit After Tax (PAT): 7688.95
+2026-04-15 06:21:20,215 DEBUG Discrepancy (L+E - A): 10816.489999999998
+2026-04-15 06:21:20,215 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 37815.96
+2026-04-15 06:21:20,215 DEBUG Trial Balance current_assets only: 37815.96
+2026-04-15 06:21:20,216 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 06:21:20,216 DEBUG Trial Balance Pensions: 0.0
+2026-04-15 06:21:20,217 DEBUG Profit After Tax (PAT): 7688.95
+2026-04-15 06:21:20,217 DEBUG Raw Retained Earnings in Trial Balance: 34671.71
+2026-04-15 06:21:20,217 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 40943.5
+2026-04-15 06:21:20,218 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 6271.79
+2026-04-15 06:21:20,218 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 42360.66
+2026-04-15 06:21:20,218 DEBUG Trial Balance Liabilities + Equity (full, for equation): 48632.45
+2026-04-15 06:21:20,219 DEBUG Format1 Total Assets (B+C+D): 37815.96
+2026-04-15 06:21:20,219 DEBUG Format1 Total Liabilities (E+H+I+J): 6271.79
+2026-04-15 06:21:20,219 DEBUG Format1 Total Equity (K): 42360.66
+2026-04-15 06:21:20,220 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 48632.45
+2026-04-15 06:21:20,220 DEBUG Format1 (E+H+I+K only, omits J accruals): 48632.45
+2026-04-15 06:21:20,220 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): 10816.49
+2026-04-15 06:21:20,221 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 06:21:20,221 DEBUG Format1 section B (Fixed assets) total: 0.0
+2026-04-15 06:21:20,221 DEBUG Format1 line E (creditors within one year): 6271.79
+2026-04-15 06:21:20,221 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-15 06:21:20,325 DEBUG Pensions: 0
+2026-04-15 06:21:20,326 DEBUG Called-up share capital not paid: 0
+2026-04-15 06:21:20,326 DEBUG Profit After Tax (PAT): -100.0
+2026-04-15 06:21:20,327 DEBUG Discrepancy (L+E - A): -2200.0
+2026-04-15 06:21:20,327 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 37915.96
+2026-04-15 06:21:20,327 DEBUG Trial Balance current_assets only: 37915.96
+2026-04-15 06:21:20,328 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 06:21:20,328 DEBUG Trial Balance Pensions: 0.0
+2026-04-15 06:21:20,328 DEBUG Profit After Tax (PAT): -100.0
+2026-04-15 06:21:20,329 DEBUG Raw Retained Earnings in Trial Balance: 29544.17
+2026-04-15 06:21:20,330 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 35815.96
+2026-04-15 06:21:20,330 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 6271.79
+2026-04-15 06:21:20,331 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 29444.17
+2026-04-15 06:21:20,331 DEBUG Trial Balance Liabilities + Equity (full, for equation): 35715.96
+2026-04-15 06:21:20,331 DEBUG Format1 Total Assets (B+C+D): 37915.96
+2026-04-15 06:21:20,332 DEBUG Format1 Total Liabilities (E+H+I+J): 6271.79
+2026-04-15 06:21:20,332 DEBUG Format1 Total Equity (K): 29444.17
+2026-04-15 06:21:20,332 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 35715.96
+2026-04-15 06:21:20,333 DEBUG Format1 (E+H+I+K only, omits J accruals): 35715.96
+2026-04-15 06:21:20,333 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): -2200.0
+2026-04-15 06:21:20,333 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 06:21:20,334 DEBUG Format1 section B (Fixed assets) total: 0.0
+2026-04-15 06:21:20,334 DEBUG Format1 line E (creditors within one year): 6271.79
+2026-04-15 06:21:20,334 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-15 06:21:28,788 DEBUG Pensions: 796.13
+2026-04-15 06:21:28,788 DEBUG Called-up share capital not paid: 0
+2026-04-15 06:21:28,789 DEBUG Profit After Tax (PAT): 13264.61
+2026-04-15 06:21:28,789 DEBUG Discrepancy (L+E - A): 9553.560000000012
+2026-04-15 06:21:28,789 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 124859.85
+2026-04-15 06:21:28,790 DEBUG Trial Balance current_assets only: 110940.03
+2026-04-15 06:21:28,790 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 06:21:28,791 DEBUG Trial Balance Pensions: 796.13
+2026-04-15 06:21:28,791 DEBUG Profit After Tax (PAT): 13264.61
+2026-04-15 06:21:28,791 DEBUG Raw Retained Earnings in Trial Balance: 0.0
+2026-04-15 06:21:28,792 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 117352.67
+2026-04-15 06:21:28,792 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 120148.8
+2026-04-15 06:21:28,792 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 14264.61
+2026-04-15 06:21:28,793 DEBUG Trial Balance Liabilities + Equity (full, for equation): 134413.41
+2026-04-15 06:21:28,793 DEBUG Format1 Total Assets (B+C+D): 124859.85
+2026-04-15 06:21:28,793 DEBUG Format1 Total Liabilities (E+H+I+J): 119352.67
+2026-04-15 06:21:28,793 DEBUG Format1 Total Equity (K): 14264.61
+2026-04-15 06:21:28,794 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 133617.28
+2026-04-15 06:21:28,794 DEBUG Format1 (E+H+I+K only, omits J accruals): 130617.28
+2026-04-15 06:21:28,794 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): 8757.43
+2026-04-15 06:21:28,794 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 06:21:28,794 DEBUG Format1 section B (Fixed assets) total: 12546.4
+2026-04-15 06:21:28,795 DEBUG Format1 line E (creditors within one year): 42652.67
+2026-04-15 06:21:28,795 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-15 06:21:33,567 DEBUG Pensions: 921.13
+2026-04-15 06:21:33,568 DEBUG Called-up share capital not paid: 0
+2026-04-15 06:21:33,568 DEBUG Profit After Tax (PAT): 30272.69
+2026-04-15 06:21:33,569 DEBUG Discrepancy (L+E - A): -12946.440000000031
+2026-04-15 06:21:33,569 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 221601.85
+2026-04-15 06:21:33,570 DEBUG Trial Balance current_assets only: 160721.39
+2026-04-15 06:21:33,570 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 06:21:33,570 DEBUG Trial Balance Pensions: 921.13
+2026-04-15 06:21:33,571 DEBUG Profit After Tax (PAT): 30272.69
+2026-04-15 06:21:33,572 DEBUG Raw Retained Earnings in Trial Balance: 3414.65
+2026-04-15 06:21:33,572 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 174461.59
+2026-04-15 06:21:33,572 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 173968.07
+2026-04-15 06:21:33,573 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 34687.34
+2026-04-15 06:21:33,573 DEBUG Trial Balance Liabilities + Equity (full, for equation): 208655.41
+2026-04-15 06:21:33,574 DEBUG Format1 Total Assets (B+C+D): 221601.85
+2026-04-15 06:21:33,574 DEBUG Format1 Total Liabilities (E+H+I+J): 173046.94
+2026-04-15 06:21:33,574 DEBUG Format1 Total Equity (K): 34687.34
+2026-04-15 06:21:33,575 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 207734.28
+2026-04-15 06:21:33,575 DEBUG Format1 (E+H+I+K only, omits J accruals): 204734.28
+2026-04-15 06:21:33,575 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): -13867.57
+2026-04-15 06:21:33,576 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 06:21:33,576 DEBUG Format1 section B (Fixed assets) total: 59507.04
+2026-04-15 06:21:33,576 DEBUG Format1 line E (creditors within one year): 82119.52
+2026-04-15 06:21:33,577 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-15 08:03:36,944 DEBUG Pensions: 0
+2026-04-15 08:03:36,945 DEBUG Called-up share capital not paid: 0
+2026-04-15 08:03:36,945 DEBUG Profit After Tax (PAT): 10250.36
+2026-04-15 08:03:36,946 DEBUG Discrepancy (L+E - A): 33377.9
+2026-04-15 08:03:36,946 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 37815.96
+2026-04-15 08:03:36,947 DEBUG Trial Balance current_assets only: 37815.96
+2026-04-15 08:03:36,947 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 08:03:36,947 DEBUG Trial Balance Pensions: 0.0
+2026-04-15 08:03:36,948 DEBUG Profit After Tax (PAT): 10250.36
+2026-04-15 08:03:36,948 DEBUG Raw Retained Earnings in Trial Balance: 34671.71
+2026-04-15 08:03:36,949 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 60943.5
+2026-04-15 08:03:36,949 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 6271.79
+2026-04-15 08:03:36,949 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 64922.07
+2026-04-15 08:03:36,949 DEBUG Trial Balance Liabilities + Equity (full, for equation): 71193.86
+2026-04-15 08:03:36,950 DEBUG Format1 Total Assets (B+C+D): 37815.96
+2026-04-15 08:03:36,950 DEBUG Format1 Total Liabilities (E+H+I+J): 6271.79
+2026-04-15 08:03:36,950 DEBUG Format1 Total Equity (K): 31544.17
+2026-04-15 08:03:36,951 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 37815.96
+2026-04-15 08:03:36,951 DEBUG Format1 (E+H+I+K only, omits J accruals): 37815.96
+2026-04-15 08:03:36,951 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): 0.0
+2026-04-15 08:03:36,951 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 08:03:36,952 DEBUG Format1 section B (Fixed assets) total: 0.0
+2026-04-15 08:03:36,952 DEBUG Format1 line E (creditors within one year): 6271.79
+2026-04-15 08:03:36,952 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-15 08:03:37,055 DEBUG Pensions: 0
+2026-04-15 08:03:37,056 DEBUG Called-up share capital not paid: 0
+2026-04-15 08:03:37,056 DEBUG Profit After Tax (PAT): -100.0
+2026-04-15 08:03:37,057 DEBUG Discrepancy (L+E - A): 17800.0
+2026-04-15 08:03:37,057 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 37915.96
+2026-04-15 08:03:37,058 DEBUG Trial Balance current_assets only: 37915.96
+2026-04-15 08:03:37,058 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 08:03:37,059 DEBUG Trial Balance Pensions: 0.0
+2026-04-15 08:03:37,059 DEBUG Profit After Tax (PAT): -100.0
+2026-04-15 08:03:37,060 DEBUG Raw Retained Earnings in Trial Balance: 29544.17
+2026-04-15 08:03:37,060 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 55815.96
+2026-04-15 08:03:37,060 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 6271.79
+2026-04-15 08:03:37,061 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 49444.17
+2026-04-15 08:03:37,061 DEBUG Trial Balance Liabilities + Equity (full, for equation): 55715.96
+2026-04-15 08:03:37,062 DEBUG Format1 Total Assets (B+C+D): 37915.96
+2026-04-15 08:03:37,062 DEBUG Format1 Total Liabilities (E+H+I+J): 6271.79
+2026-04-15 08:03:37,062 DEBUG Format1 Total Equity (K): 31644.17
+2026-04-15 08:03:37,063 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 37915.96
+2026-04-15 08:03:37,063 DEBUG Format1 (E+H+I+K only, omits J accruals): 37915.96
+2026-04-15 08:03:37,063 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): 0.0
+2026-04-15 08:03:37,064 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 08:03:37,064 DEBUG Format1 section B (Fixed assets) total: 0.0
+2026-04-15 08:03:37,064 DEBUG Format1 line E (creditors within one year): 6271.79
+2026-04-15 08:03:37,065 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-15 08:03:46,268 DEBUG Pensions: 796.13
+2026-04-15 08:03:46,269 DEBUG Called-up share capital not paid: 0
+2026-04-15 08:03:46,269 DEBUG Profit After Tax (PAT): 13264.61
+2026-04-15 08:03:46,269 DEBUG Discrepancy (L+E - A): 9553.560000000012
+2026-04-15 08:03:46,270 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 124859.85
+2026-04-15 08:03:46,270 DEBUG Trial Balance current_assets only: 110940.03
+2026-04-15 08:03:46,271 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 08:03:46,271 DEBUG Trial Balance Pensions: 796.13
+2026-04-15 08:03:46,271 DEBUG Profit After Tax (PAT): 13264.61
+2026-04-15 08:03:46,272 DEBUG Raw Retained Earnings in Trial Balance: 0.0
+2026-04-15 08:03:46,272 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 117352.67
+2026-04-15 08:03:46,272 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 120148.8
+2026-04-15 08:03:46,273 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 14264.61
+2026-04-15 08:03:46,273 DEBUG Trial Balance Liabilities + Equity (full, for equation): 134413.41
+2026-04-15 08:03:46,273 DEBUG Format1 Total Assets (B+C+D): 124859.85
+2026-04-15 08:03:46,274 DEBUG Format1 Total Liabilities (E+H+I+J): 119352.67
+2026-04-15 08:03:46,274 DEBUG Format1 Total Equity (K): 5507.18
+2026-04-15 08:03:46,274 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 124859.85
+2026-04-15 08:03:46,275 DEBUG Format1 (E+H+I+K only, omits J accruals): 121859.85
+2026-04-15 08:03:46,275 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): 0.0
+2026-04-15 08:03:46,275 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 08:03:46,276 DEBUG Format1 section B (Fixed assets) total: 12546.4
+2026-04-15 08:03:46,276 DEBUG Format1 line E (creditors within one year): 42652.67
+2026-04-15 08:03:46,276 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-15 08:03:49,958 DEBUG Pensions: 921.13
+2026-04-15 08:03:49,959 DEBUG Called-up share capital not paid: 0
+2026-04-15 08:03:49,959 DEBUG Profit After Tax (PAT): 30272.69
+2026-04-15 08:03:49,960 DEBUG Discrepancy (L+E - A): -12946.440000000031
+2026-04-15 08:03:49,960 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 221601.85
+2026-04-15 08:03:49,961 DEBUG Trial Balance current_assets only: 160721.39
+2026-04-15 08:03:49,961 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 08:03:49,962 DEBUG Trial Balance Pensions: 921.13
+2026-04-15 08:03:49,962 DEBUG Profit After Tax (PAT): 30272.69
+2026-04-15 08:03:49,963 DEBUG Raw Retained Earnings in Trial Balance: 3414.65
+2026-04-15 08:03:49,963 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 174461.59
+2026-04-15 08:03:49,963 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 173968.07
+2026-04-15 08:03:49,964 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 34687.34
+2026-04-15 08:03:49,964 DEBUG Trial Balance Liabilities + Equity (full, for equation): 208655.41
+2026-04-15 08:03:49,964 DEBUG Format1 Total Assets (B+C+D): 221601.85
+2026-04-15 08:03:49,965 DEBUG Format1 Total Liabilities (E+H+I+J): 173046.94
+2026-04-15 08:03:49,965 DEBUG Format1 Total Equity (K): 48554.91
+2026-04-15 08:03:49,965 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 221601.85
+2026-04-15 08:03:49,966 DEBUG Format1 (E+H+I+K only, omits J accruals): 218601.85
+2026-04-15 08:03:49,966 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): 0.0
+2026-04-15 08:03:49,966 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 08:03:49,967 DEBUG Format1 section B (Fixed assets) total: 59507.04
+2026-04-15 08:03:49,967 DEBUG Format1 line E (creditors within one year): 82119.52
+2026-04-15 08:03:49,967 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-15 08:09:38,879 DEBUG Pensions: 0
+2026-04-15 08:09:38,879 DEBUG Called-up share capital not paid: 0
+2026-04-15 08:09:38,880 DEBUG Profit After Tax (PAT): 10250.36
+2026-04-15 08:09:38,880 DEBUG Discrepancy (L+E - A): 33377.9
+2026-04-15 08:09:38,881 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 37815.96
+2026-04-15 08:09:38,881 DEBUG Trial Balance current_assets only: 37815.96
+2026-04-15 08:09:38,881 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 08:09:38,882 DEBUG Trial Balance Pensions: 0.0
+2026-04-15 08:09:38,882 DEBUG Profit After Tax (PAT): 10250.36
+2026-04-15 08:09:38,882 DEBUG Raw Retained Earnings in Trial Balance: 34671.71
+2026-04-15 08:09:38,882 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 60943.5
+2026-04-15 08:09:38,883 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 6271.79
+2026-04-15 08:09:38,883 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 64922.07
+2026-04-15 08:09:38,884 DEBUG Trial Balance Liabilities + Equity (full, for equation): 71193.86
+2026-04-15 08:09:38,884 DEBUG Format1 Total Assets (B+C+D): 37815.96
+2026-04-15 08:09:38,884 DEBUG Format1 Total Liabilities (E+H+I+J): 6271.79
+2026-04-15 08:09:38,885 DEBUG Format1 Total Equity (K): 31544.17
+2026-04-15 08:09:38,885 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 37815.96
+2026-04-15 08:09:38,885 DEBUG Format1 (E+H+I+K only, omits J accruals): 37815.96
+2026-04-15 08:09:38,886 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): 0.0
+2026-04-15 08:09:38,886 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 08:09:38,886 DEBUG Format1 section B (Fixed assets) total: 0.0
+2026-04-15 08:09:38,887 DEBUG Format1 line E (creditors within one year): 6271.79
+2026-04-15 08:09:38,887 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-15 08:09:39,017 DEBUG Pensions: 0
+2026-04-15 08:09:39,017 DEBUG Called-up share capital not paid: 0
+2026-04-15 08:09:39,018 DEBUG Profit After Tax (PAT): -100.0
+2026-04-15 08:09:39,019 DEBUG Discrepancy (L+E - A): 17800.0
+2026-04-15 08:09:39,019 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 37915.96
+2026-04-15 08:09:39,019 DEBUG Trial Balance current_assets only: 37915.96
+2026-04-15 08:09:39,020 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 08:09:39,020 DEBUG Trial Balance Pensions: 0.0
+2026-04-15 08:09:39,021 DEBUG Profit After Tax (PAT): -100.0
+2026-04-15 08:09:39,021 DEBUG Raw Retained Earnings in Trial Balance: 29544.17
+2026-04-15 08:09:39,022 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 55815.96
+2026-04-15 08:09:39,022 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 6271.79
+2026-04-15 08:09:39,022 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 49444.17
+2026-04-15 08:09:39,023 DEBUG Trial Balance Liabilities + Equity (full, for equation): 55715.96
+2026-04-15 08:09:39,023 DEBUG Format1 Total Assets (B+C+D): 37915.96
+2026-04-15 08:09:39,023 DEBUG Format1 Total Liabilities (E+H+I+J): 6271.79
+2026-04-15 08:09:39,024 DEBUG Format1 Total Equity (K): 31644.17
+2026-04-15 08:09:39,024 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 37915.96
+2026-04-15 08:09:39,024 DEBUG Format1 (E+H+I+K only, omits J accruals): 37915.96
+2026-04-15 08:09:39,025 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): 0.0
+2026-04-15 08:09:39,025 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 08:09:39,026 DEBUG Format1 section B (Fixed assets) total: 0.0
+2026-04-15 08:09:39,026 DEBUG Format1 line E (creditors within one year): 6271.79
+2026-04-15 08:09:39,026 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-15 08:09:46,958 DEBUG Pensions: 796.13
+2026-04-15 08:09:46,959 DEBUG Called-up share capital not paid: 0
+2026-04-15 08:09:46,959 DEBUG Profit After Tax (PAT): 13264.61
+2026-04-15 08:09:46,960 DEBUG Discrepancy (L+E - A): 9553.560000000012
+2026-04-15 08:09:46,960 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 124859.85
+2026-04-15 08:09:46,960 DEBUG Trial Balance current_assets only: 110940.03
+2026-04-15 08:09:46,961 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 08:09:46,961 DEBUG Trial Balance Pensions: 796.13
+2026-04-15 08:09:46,962 DEBUG Profit After Tax (PAT): 13264.61
+2026-04-15 08:09:46,962 DEBUG Raw Retained Earnings in Trial Balance: 0.0
+2026-04-15 08:09:46,962 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 117352.67
+2026-04-15 08:09:46,962 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 120148.8
+2026-04-15 08:09:46,963 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 14264.61
+2026-04-15 08:09:46,963 DEBUG Trial Balance Liabilities + Equity (full, for equation): 134413.41
+2026-04-15 08:09:46,963 DEBUG Format1 Total Assets (B+C+D): 124859.85
+2026-04-15 08:09:46,964 DEBUG Format1 Total Liabilities (E+H+I+J): 119352.67
+2026-04-15 08:09:46,964 DEBUG Format1 Total Equity (K): 5507.18
+2026-04-15 08:09:46,964 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 124859.85
+2026-04-15 08:09:46,964 DEBUG Format1 (E+H+I+K only, omits J accruals): 121859.85
+2026-04-15 08:09:46,965 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): 0.0
+2026-04-15 08:09:46,965 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 08:09:46,965 DEBUG Format1 section B (Fixed assets) total: 12546.4
+2026-04-15 08:09:46,966 DEBUG Format1 line E (creditors within one year): 42652.67
+2026-04-15 08:09:46,966 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-15 08:09:50,642 DEBUG Pensions: 921.13
+2026-04-15 08:09:50,642 DEBUG Called-up share capital not paid: 0
+2026-04-15 08:09:50,643 DEBUG Profit After Tax (PAT): 30272.69
+2026-04-15 08:09:50,643 DEBUG Discrepancy (L+E - A): -12946.440000000031
+2026-04-15 08:09:50,644 DEBUG Trial Balance Total Assets (fixed+current+prep+called_up): 221601.85
+2026-04-15 08:09:50,644 DEBUG Trial Balance current_assets only: 160721.39
+2026-04-15 08:09:50,645 DEBUG Trial Balance Called-up Share Capital Not Paid: 0.0
+2026-04-15 08:09:50,645 DEBUG Trial Balance Pensions: 921.13
+2026-04-15 08:09:50,646 DEBUG Profit After Tax (PAT): 30272.69
+2026-04-15 08:09:50,646 DEBUG Raw Retained Earnings in Trial Balance: 3414.65
+2026-04-15 08:09:50,647 DEBUG Trial Balance (partial) CL+NCL+Prov+Equity TB: 174461.59
+2026-04-15 08:09:50,647 DEBUG Trial Balance liabilities (full CL+NCL+Prov+Pensions+Accruals): 173968.07
+2026-04-15 08:09:50,648 DEBUG Trial Balance equity for A=L+E (TB equity + PAT add-on): 34687.34
+2026-04-15 08:09:50,648 DEBUG Trial Balance Liabilities + Equity (full, for equation): 208655.41
+2026-04-15 08:09:50,649 DEBUG Format1 Total Assets (B+C+D): 221601.85
+2026-04-15 08:09:50,649 DEBUG Format1 Total Liabilities (E+H+I+J): 173046.94
+2026-04-15 08:09:50,649 DEBUG Format1 Total Equity (K): 48554.91
+2026-04-15 08:09:50,650 DEBUG Format1 Liabilities + Equity (E+H+I+J+K): 221601.85
+2026-04-15 08:09:50,650 DEBUG Format1 (E+H+I+K only, omits J accruals): 218601.85
+2026-04-15 08:09:50,650 DEBUG Balance Sheet Discrepancy Format1 (L+E - A): 0.0
+2026-04-15 08:09:50,651 DEBUG Fallback rows on balance sheet (sum of balances): 0.0
+2026-04-15 08:09:50,651 DEBUG Format1 section B (Fixed assets) total: 59507.04
+2026-04-15 08:09:50,651 DEBUG Format1 line E (creditors within one year): 82119.52
+2026-04-15 08:09:50,651 DEBUG Called-up share capital not paid is in TB asset total above; format1 embeds in B+C+D as applicable (no separate line).
+2026-04-16 02:11:07,327 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/QBO_2024.pdf
+2026-04-16 02:11:07,328 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 02:11:07,482 INFO [1] parse        | format=QBO | rows=14 | sum(balance)=0.00
+2026-04-16 02:11:07,482 INFO 
+[2] validate
+2026-04-16 02:11:07,482 INFO --- VALIDATION (raw balances) ---
+2026-04-16 02:11:07,483 INFO Total Balance: 0.00
+2026-04-16 02:11:07,483 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 02:11:07,491 INFO [3] classify     | deterministic=11 human_override=3
+2026-04-16 02:11:07,491 INFO [4] normalize    | rows=14 | sum(balance)=0.00
+2026-04-16 02:11:07,492 INFO [5] reporting    | P&L accounts=2 | BS accounts=12 | suspense=yes amount=-33377.9
+2026-04-16 02:11:07,492 INFO [6] bs_equation    | assets=37815.96 | liabilities=6271.79 | equity_tb=54671.71 | PAT=10250.36 | equity_total=64922.07 | delta=-33377.90 | NOT balanced
+2026-04-16 02:11:07,493 INFO [detail] TB vs format1 | TB_assets=37815.96 | format1_A=37815.96 | format1_L+E=37815.96 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=64922.07
+2026-04-16 02:11:07,525 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2024_report.pdf
+2026-04-16 02:11:07,536 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2024.json
+2026-04-16 02:11:07,537 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/QBO_2025.pdf
+2026-04-16 02:11:07,538 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 02:11:07,617 INFO [1] parse        | format=QBO | rows=13 | sum(balance)=0.00
+2026-04-16 02:11:07,617 INFO 
+[2] validate
+2026-04-16 02:11:07,617 INFO --- VALIDATION (raw balances) ---
+2026-04-16 02:11:07,617 INFO Total Balance: 0.00
+2026-04-16 02:11:07,618 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 02:11:07,626 INFO [3] classify     | deterministic=12 human_override=1
+2026-04-16 02:11:07,627 INFO [4] normalize    | rows=13 | sum(balance)=0.00
+2026-04-16 02:11:07,627 INFO [5] reporting    | P&L accounts=1 | BS accounts=12 | suspense=yes amount=-17800.0
+2026-04-16 02:11:07,628 INFO [6] bs_equation    | assets=37915.96 | liabilities=6271.79 | equity_tb=49544.17 | PAT=-100.00 | equity_total=49444.17 | delta=-17800.00 | NOT balanced
+2026-04-16 02:11:07,628 INFO [detail] TB vs format1 | TB_assets=37915.96 | format1_A=37915.96 | format1_L+E=37915.96 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=49444.17
+2026-04-16 02:11:07,629 INFO 
+--- Statement validation ---
+2026-04-16 02:11:07,629 INFO   [ERROR] Depreciation recorded but no fixed asset present
+2026-04-16 02:11:07,630 INFO   [WARN] Receivables exist but no revenue recorded
+2026-04-16 02:11:07,660 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2025_report.pdf
+2026-04-16 02:11:07,671 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2025.json
+2026-04-16 02:11:07,672 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/Xero_2024.pdf
+2026-04-16 02:11:07,673 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 02:11:07,721 INFO [1] parse        | format=XERO | rows=37 | sum(balance)=0.00
+2026-04-16 02:11:07,722 INFO 
+[2] validate
+2026-04-16 02:11:07,722 INFO --- VALIDATION (raw balances) ---
+2026-04-16 02:11:07,722 INFO Total Balance: 0.00
+2026-04-16 02:11:07,723 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 02:11:18,481 INFO [3] classify     | deterministic=35 llm=2
+2026-04-16 02:11:18,481 INFO [4] normalize    | rows=37 | sum(balance)=0.00
+2026-04-16 02:11:18,482 INFO [5] reporting    | P&L accounts=21 | BS accounts=16 | suspense=yes amount=-8757.43
+2026-04-16 02:11:18,482 INFO [6] bs_equation    | assets=124859.85 | liabilities=120148.80 | equity_tb=1000.00 | PAT=13264.61 | equity_total=14264.61 | delta=-9553.56 | NOT balanced
+2026-04-16 02:11:18,483 INFO [detail] TB vs format1 | TB_assets=124859.85 | format1_A=124859.85 | format1_L+E=124859.85 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=14264.61
+2026-04-16 02:11:18,540 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2024_report.pdf
+2026-04-16 02:11:18,553 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2024.json
+2026-04-16 02:11:18,554 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/Xero_2025.pdf
+2026-04-16 02:11:18,554 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 02:11:18,607 INFO [1] parse        | format=XERO | rows=46 | sum(balance)=0.00
+2026-04-16 02:11:18,607 INFO 
+[2] validate
+2026-04-16 02:11:18,607 INFO --- VALIDATION (raw balances) ---
+2026-04-16 02:11:18,608 INFO Total Balance: 0.00
+2026-04-16 02:11:18,608 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 02:11:23,969 INFO [3] classify     | deterministic=44 llm=2
+2026-04-16 02:11:23,969 INFO [4] normalize    | rows=46 | sum(balance)=0.00
+2026-04-16 02:11:23,973 INFO [5] reporting    | P&L accounts=27 | BS accounts=19 | suspense=yes amount=13867.57
+2026-04-16 02:11:23,974 INFO [6] bs_equation    | assets=221601.85 | liabilities=173968.07 | equity_tb=4414.65 | PAT=30272.69 | equity_total=34687.34 | delta=12946.44 | NOT balanced
+2026-04-16 02:11:23,975 INFO [detail] TB vs format1 | TB_assets=221601.85 | format1_A=221601.85 | format1_L+E=221601.85 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=34687.34
+2026-04-16 02:11:24,024 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2025_report.pdf
+2026-04-16 02:11:24,037 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2025.json
+2026-04-16 02:35:36,147 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/QBO_2024.pdf
+2026-04-16 02:35:36,147 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 02:35:36,246 INFO [1] parse        | format=QBO | rows=14 | sum(balance)=0.00
+2026-04-16 02:35:36,246 INFO 
+[2] validate
+2026-04-16 02:35:36,247 INFO --- VALIDATION (raw balances) ---
+2026-04-16 02:35:36,247 INFO Total Balance: 0.00
+2026-04-16 02:35:36,247 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 02:35:36,257 INFO [3] classify     | deterministic=11 human_override=3
+2026-04-16 02:35:36,257 INFO [4] normalize    | rows=14 | sum(balance)=0.00
+2026-04-16 02:35:36,258 INFO [5] reporting    | P&L accounts=2 | BS accounts=12 | suspense=yes amount=-33377.9
+2026-04-16 02:35:36,258 INFO [6] bs_equation    | assets=37815.96 | liabilities=6271.79 | equity_tb=54671.71 | PAT=10250.36 | equity_total=64922.07 | delta=-33377.90 | NOT balanced
+2026-04-16 02:35:36,259 INFO [detail] TB vs format1 | TB_assets=37815.96 | format1_A=37815.96 | format1_L+E=37815.96 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=64922.07
+2026-04-16 02:35:36,284 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2024_report.pdf
+2026-04-16 02:35:36,289 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2024.json
+2026-04-16 02:35:36,290 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/QBO_2025.pdf
+2026-04-16 02:35:36,290 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 02:35:36,358 INFO [1] parse        | format=QBO | rows=13 | sum(balance)=0.00
+2026-04-16 02:35:36,358 INFO 
+[2] validate
+2026-04-16 02:35:36,358 INFO --- VALIDATION (raw balances) ---
+2026-04-16 02:35:36,359 INFO Total Balance: 0.00
+2026-04-16 02:35:36,359 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 02:35:36,370 INFO [3] classify     | deterministic=12 human_override=1
+2026-04-16 02:35:36,370 INFO [4] normalize    | rows=13 | sum(balance)=0.00
+2026-04-16 02:35:36,371 INFO [5] reporting    | P&L accounts=1 | BS accounts=12 | suspense=yes amount=-17800.0
+2026-04-16 02:35:36,371 INFO [6] bs_equation    | assets=37915.96 | liabilities=6271.79 | equity_tb=49544.17 | PAT=-100.00 | equity_total=49444.17 | delta=-17800.00 | NOT balanced
+2026-04-16 02:35:36,371 INFO [detail] TB vs format1 | TB_assets=37915.96 | format1_A=37915.96 | format1_L+E=37915.96 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=49444.17
+2026-04-16 02:35:36,372 INFO 
+--- Statement validation ---
+2026-04-16 02:35:36,372 INFO   [ERROR] Depreciation recorded but no fixed asset present
+2026-04-16 02:35:36,373 INFO   [WARN] Receivables exist but no revenue recorded
+2026-04-16 02:35:36,396 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2025_report.pdf
+2026-04-16 02:35:36,400 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2025.json
+2026-04-16 02:35:36,401 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/Xero_2024.pdf
+2026-04-16 02:35:36,402 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 02:35:36,441 INFO [1] parse        | format=XERO | rows=37 | sum(balance)=0.00
+2026-04-16 02:35:36,441 INFO 
+[2] validate
+2026-04-16 02:35:36,442 INFO --- VALIDATION (raw balances) ---
+2026-04-16 02:35:36,442 INFO Total Balance: 0.00
+2026-04-16 02:35:36,442 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 02:35:44,294 INFO [3] classify     | deterministic=35 llm=2
+2026-04-16 02:35:44,295 INFO [4] normalize    | rows=37 | sum(balance)=0.00
+2026-04-16 02:35:44,296 INFO [5] reporting    | P&L accounts=21 | BS accounts=16 | suspense=yes amount=-9553.56
+2026-04-16 02:35:44,296 INFO [6] bs_equation    | assets=124859.85 | liabilities=120148.80 | equity_tb=1000.00 | PAT=13264.61 | equity_total=14264.61 | delta=-9553.56 | NOT balanced
+2026-04-16 02:35:44,296 INFO [detail] TB vs format1 | TB_assets=124859.85 | format1_A=124859.85 | format1_L+E=124859.85 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=14264.61
+2026-04-16 02:35:44,334 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2024_report.pdf
+2026-04-16 02:35:44,339 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2024.json
+2026-04-16 02:35:44,340 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/Xero_2025.pdf
+2026-04-16 02:35:44,341 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 02:35:44,382 INFO [1] parse        | format=XERO | rows=46 | sum(balance)=0.00
+2026-04-16 02:35:44,382 INFO 
+[2] validate
+2026-04-16 02:35:44,382 INFO --- VALIDATION (raw balances) ---
+2026-04-16 02:35:44,383 INFO Total Balance: 0.00
+2026-04-16 02:35:44,383 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 02:35:47,213 INFO [3] classify     | deterministic=44 llm=2
+2026-04-16 02:35:47,214 INFO [4] normalize    | rows=46 | sum(balance)=0.00
+2026-04-16 02:35:47,219 INFO [5] reporting    | P&L accounts=27 | BS accounts=19 | suspense=yes amount=12946.44
+2026-04-16 02:35:47,220 INFO [6] bs_equation    | assets=221601.85 | liabilities=173968.07 | equity_tb=4414.65 | PAT=30272.69 | equity_total=34687.34 | delta=12946.44 | NOT balanced
+2026-04-16 02:35:47,220 INFO [detail] TB vs format1 | TB_assets=221601.85 | format1_A=221601.85 | format1_L+E=221601.85 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=34687.34
+2026-04-16 02:35:47,261 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2025_report.pdf
+2026-04-16 02:35:47,267 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2025.json
+2026-04-16 03:06:27,333 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/QBO_2024.pdf
+2026-04-16 03:06:27,333 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:06:27,451 INFO [1] parse        | format=QBO | rows=14 | sum(balance)=0.00
+2026-04-16 03:06:27,451 INFO 
+[2] validate
+2026-04-16 03:06:27,452 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:06:27,452 INFO Total Balance: 0.00
+2026-04-16 03:06:27,452 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:06:27,462 INFO [3] classify     | deterministic=11 human_override=3
+2026-04-16 03:06:27,463 INFO [4] normalize    | rows=14 | sum(balance)=0.00
+2026-04-16 03:06:27,463 INFO [5] reporting    | P&L accounts=2 | BS accounts=12 | suspense=yes amount=-33377.9
+2026-04-16 03:06:27,464 INFO [6] bs_equation    | assets=37815.96 | liabilities=6271.79 | equity_tb=54671.71 | PAT=10250.36 | equity_total=64922.07 | delta=-33377.90 | NOT balanced
+2026-04-16 03:06:27,464 INFO [detail] TB vs format1 | TB_assets=37815.96 | format1_A=37815.96 | format1_L+E=37815.96 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=64922.07
+2026-04-16 03:06:27,494 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2024_report.pdf
+2026-04-16 03:06:27,498 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2024.json
+2026-04-16 03:06:27,499 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/QBO_2025.pdf
+2026-04-16 03:06:27,500 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:06:27,571 INFO [1] parse        | format=QBO | rows=13 | sum(balance)=0.00
+2026-04-16 03:06:27,571 INFO 
+[2] validate
+2026-04-16 03:06:27,572 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:06:27,572 INFO Total Balance: 0.00
+2026-04-16 03:06:27,572 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:06:27,583 INFO [3] classify     | deterministic=12 human_override=1
+2026-04-16 03:06:27,583 INFO [4] normalize    | rows=13 | sum(balance)=0.00
+2026-04-16 03:06:27,584 INFO [5] reporting    | P&L accounts=1 | BS accounts=12 | suspense=yes amount=-17800.0
+2026-04-16 03:06:27,584 INFO [6] bs_equation    | assets=37915.96 | liabilities=6271.79 | equity_tb=49544.17 | PAT=-100.00 | equity_total=49444.17 | delta=-17800.00 | NOT balanced
+2026-04-16 03:06:27,585 INFO [detail] TB vs format1 | TB_assets=37915.96 | format1_A=37915.96 | format1_L+E=37915.96 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=49444.17
+2026-04-16 03:06:27,585 INFO 
+--- Statement validation ---
+2026-04-16 03:06:27,586 INFO   [ERROR] Depreciation recorded but no fixed asset present
+2026-04-16 03:06:27,586 INFO   [WARN] Receivables exist but no revenue recorded
+2026-04-16 03:06:27,612 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2025_report.pdf
+2026-04-16 03:06:27,617 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2025.json
+2026-04-16 03:06:27,618 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/Xero_2024.pdf
+2026-04-16 03:06:27,619 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:06:27,663 INFO [1] parse        | format=XERO | rows=37 | sum(balance)=0.00
+2026-04-16 03:06:27,663 INFO 
+[2] validate
+2026-04-16 03:06:27,664 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:06:27,664 INFO Total Balance: 0.00
+2026-04-16 03:06:27,665 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:06:37,010 INFO [3] classify     | deterministic=35 llm=2
+2026-04-16 03:06:37,010 INFO [4] normalize    | rows=37 | sum(balance)=0.00
+2026-04-16 03:06:37,011 INFO [5] reporting    | P&L accounts=21 | BS accounts=16 | suspense=no
+2026-04-16 03:06:37,011 INFO [6] bs_equation    | assets=124859.85 | liabilities=120148.80 | equity_tb=1000.00 | PAT=3711.05 | equity_total=4711.05 | delta=-0.00 | balanced
+2026-04-16 03:06:37,012 INFO [detail] TB vs format1 | TB_assets=124859.85 | format1_A=124859.85 | format1_L+E=124859.85 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=4711.05
+2026-04-16 03:06:37,055 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2024_report.pdf
+2026-04-16 03:06:37,061 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2024.json
+2026-04-16 03:06:37,062 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/Xero_2025.pdf
+2026-04-16 03:06:37,063 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:06:37,107 INFO [1] parse        | format=XERO | rows=46 | sum(balance)=0.00
+2026-04-16 03:06:37,108 INFO 
+[2] validate
+2026-04-16 03:06:37,108 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:06:37,109 INFO Total Balance: 0.00
+2026-04-16 03:06:37,109 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:06:43,287 INFO [3] classify     | deterministic=44 llm=2
+2026-04-16 03:06:43,288 INFO [4] normalize    | rows=46 | sum(balance)=0.00
+2026-04-16 03:06:43,292 INFO [5] reporting    | P&L accounts=27 | BS accounts=19 | suspense=yes amount=24000.0
+2026-04-16 03:06:43,292 INFO [6] bs_equation    | assets=221601.85 | liabilities=173968.07 | equity_tb=4414.65 | PAT=19219.13 | equity_total=23633.78 | delta=24000.00 | NOT balanced
+2026-04-16 03:06:43,293 INFO [detail] TB vs format1 | TB_assets=221601.85 | format1_A=221601.85 | format1_L+E=221601.85 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=23633.78
+2026-04-16 03:06:43,348 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2025_report.pdf
+2026-04-16 03:06:43,355 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2025.json
+2026-04-16 03:20:21,160 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/QBO_2024.pdf
+2026-04-16 03:20:21,160 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:20:21,315 INFO [1] parse        | format=QBO | rows=14 | sum(balance)=0.00
+2026-04-16 03:20:21,315 INFO 
+[2] validate
+2026-04-16 03:20:21,316 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:20:21,316 INFO Total Balance: 0.00
+2026-04-16 03:20:21,316 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:20:21,324 INFO [3] classify     | deterministic=11 human_override=3
+2026-04-16 03:20:21,324 INFO [4] normalize    | rows=14 | sum(balance)=0.00
+2026-04-16 03:20:21,325 INFO [5] reporting    | P&L accounts=2 | BS accounts=12 | suspense=yes amount=-33377.9
+2026-04-16 03:20:21,325 INFO [6] bs_equation    | assets=37815.96 | liabilities=6271.79 | equity_tb=54671.71 | PAT=10250.36 | equity_total=64922.07 | delta=-33377.90 | NOT balanced
+2026-04-16 03:20:21,325 INFO [detail] TB vs format1 | TB_assets=37815.96 | format1_A=37815.96 | format1_L+E=37815.96 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=64922.07
+2026-04-16 03:20:21,354 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2024_report.pdf
+2026-04-16 03:20:21,358 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2024.json
+2026-04-16 03:20:21,359 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/QBO_2025.pdf
+2026-04-16 03:20:21,359 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:20:21,439 INFO [1] parse        | format=QBO | rows=13 | sum(balance)=0.00
+2026-04-16 03:20:21,440 INFO 
+[2] validate
+2026-04-16 03:20:21,440 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:20:21,440 INFO Total Balance: 0.00
+2026-04-16 03:20:21,440 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:20:27,738 INFO [3] classify     | deterministic=11 human_override=1 llm=1
+2026-04-16 03:20:27,739 INFO [4] normalize    | rows=13 | sum(balance)=0.00
+2026-04-16 03:20:27,740 INFO [5] reporting    | P&L accounts=0 | BS accounts=13 | suspense=yes amount=-17800.0
+2026-04-16 03:20:27,740 INFO [6] bs_equation    | assets=38015.96 | liabilities=6271.79 | equity_tb=49544.17 | PAT=0.00 | equity_total=49544.17 | delta=-17800.00 | NOT balanced
+2026-04-16 03:20:27,741 INFO [detail] TB vs format1 | TB_assets=38015.96 | format1_A=38015.96 | format1_L+E=38015.96 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=49544.17
+2026-04-16 03:20:27,741 INFO 
+--- Statement validation ---
+2026-04-16 03:20:27,741 INFO   [WARN] Receivables exist but no revenue recorded
+2026-04-16 03:20:27,768 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2025_report.pdf
+2026-04-16 03:20:27,773 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2025.json
+2026-04-16 03:20:27,774 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/Xero_2024.pdf
+2026-04-16 03:20:27,775 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:20:27,812 INFO [1] parse        | format=XERO | rows=37 | sum(balance)=0.00
+2026-04-16 03:20:27,812 INFO 
+[2] validate
+2026-04-16 03:20:27,813 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:20:27,813 INFO Total Balance: 0.00
+2026-04-16 03:20:27,813 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:20:31,802 INFO [3] classify     | deterministic=35 llm=2
+2026-04-16 03:20:31,803 INFO [4] normalize    | rows=37 | sum(balance)=0.00
+2026-04-16 03:20:31,806 INFO [5] reporting    | P&L accounts=21 | BS accounts=16 | suspense=no
+2026-04-16 03:20:31,807 INFO [6] bs_equation    | assets=124859.85 | liabilities=120148.80 | equity_tb=1000.00 | PAT=3711.05 | equity_total=4711.05 | delta=-0.00 | balanced
+2026-04-16 03:20:31,808 INFO [detail] TB vs format1 | TB_assets=124859.85 | format1_A=124859.85 | format1_L+E=124859.85 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=4711.05
+2026-04-16 03:20:31,853 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2024_report.pdf
+2026-04-16 03:20:31,858 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2024.json
+2026-04-16 03:20:31,859 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/Xero_2025.pdf
+2026-04-16 03:20:31,860 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:20:31,902 INFO [1] parse        | format=XERO | rows=46 | sum(balance)=0.00
+2026-04-16 03:20:31,902 INFO 
+[2] validate
+2026-04-16 03:20:31,902 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:20:31,903 INFO Total Balance: 0.00
+2026-04-16 03:20:31,903 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:20:35,325 INFO [3] classify     | deterministic=44 llm=2
+2026-04-16 03:20:35,325 INFO [4] normalize    | rows=46 | sum(balance)=0.00
+2026-04-16 03:20:35,326 INFO [5] reporting    | P&L accounts=26 | BS accounts=20 | suspense=no
+2026-04-16 03:20:35,326 INFO [6] bs_equation    | assets=209601.85 | liabilities=173968.07 | equity_tb=4414.65 | PAT=31219.13 | equity_total=35633.78 | delta=0.00 | balanced
+2026-04-16 03:20:35,327 INFO [detail] TB vs format1 | TB_assets=209601.85 | format1_A=209601.85 | format1_L+E=209601.85 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=35633.78
+2026-04-16 03:20:35,374 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2025_report.pdf
+2026-04-16 03:20:35,380 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2025.json
+2026-04-16 03:47:00,128 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/QBO_2024.pdf
+2026-04-16 03:47:00,129 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:47:00,238 INFO [1] parse        | format=QBO | rows=14 | sum(balance)=0.00
+2026-04-16 03:47:00,239 INFO 
+[2] validate
+2026-04-16 03:47:00,239 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:47:00,239 INFO Total Balance: 0.00
+2026-04-16 03:47:00,240 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:47:00,248 INFO [3] classify     | deterministic=11 human_override=3
+2026-04-16 03:47:00,248 INFO [4] normalize    | rows=14 | sum(balance)=0.00
+2026-04-16 03:47:00,249 INFO [5] reporting    | P&L accounts=2 | BS accounts=12 | suspense=yes amount=-15377.9
+2026-04-16 03:47:00,249 INFO [6] bs_equation    | assets=9815.96 | liabilities=271.79 | equity_tb=14671.71 | PAT=10250.36 | equity_total=24922.07 | delta=-15377.90 | NOT balanced
+2026-04-16 03:47:00,250 INFO [detail] TB vs format1 | TB_assets=9815.96 | format1_A=9815.96 | format1_L+E=9815.96 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=24922.07
+2026-04-16 03:47:00,277 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2024_report.pdf
+2026-04-16 03:47:00,282 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2024.json
+2026-04-16 03:47:00,283 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/QBO_2025.pdf
+2026-04-16 03:47:00,284 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:47:00,348 INFO [1] parse        | format=QBO | rows=13 | sum(balance)=0.00
+2026-04-16 03:47:00,349 INFO 
+[2] validate
+2026-04-16 03:47:00,349 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:47:00,349 INFO Total Balance: 0.00
+2026-04-16 03:47:00,350 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:47:06,262 INFO [3] classify     | deterministic=11 human_override=1 llm=1
+2026-04-16 03:47:06,263 INFO [4] normalize    | rows=13 | sum(balance)=0.00
+2026-04-16 03:47:06,264 INFO [5] reporting    | P&L accounts=0 | BS accounts=13 | suspense=no
+2026-04-16 03:47:06,264 INFO [6] bs_equation    | assets=9815.96 | liabilities=271.79 | equity_tb=9544.17 | PAT=0.00 | equity_total=9544.17 | delta=0.00 | balanced
+2026-04-16 03:47:06,265 INFO [detail] TB vs format1 | TB_assets=9815.96 | format1_A=9815.96 | format1_L+E=9815.96 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=9544.17
+2026-04-16 03:47:06,265 INFO 
+--- Statement validation ---
+2026-04-16 03:47:06,265 INFO   [WARN] Receivables exist but no revenue recorded
+2026-04-16 03:47:06,289 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2025_report.pdf
+2026-04-16 03:47:06,293 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2025.json
+2026-04-16 03:47:06,294 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/Xero_2024.pdf
+2026-04-16 03:47:06,295 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:47:06,328 INFO [1] parse        | format=XERO | rows=37 | sum(balance)=0.00
+2026-04-16 03:47:06,328 INFO 
+[2] validate
+2026-04-16 03:47:06,328 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:47:06,329 INFO Total Balance: 0.00
+2026-04-16 03:47:06,329 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:47:10,368 INFO [3] classify     | deterministic=35 llm=2
+2026-04-16 03:47:10,369 INFO [4] normalize    | rows=37 | sum(balance)=0.00
+2026-04-16 03:47:10,373 INFO [5] reporting    | P&L accounts=21 | BS accounts=16 | suspense=no
+2026-04-16 03:47:10,374 INFO [6] bs_equation    | assets=124859.85 | liabilities=120148.80 | equity_tb=1000.00 | PAT=3711.05 | equity_total=4711.05 | delta=-0.00 | balanced
+2026-04-16 03:47:10,374 INFO [detail] TB vs format1 | TB_assets=124859.85 | format1_A=124859.85 | format1_L+E=124859.85 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=4711.05
+2026-04-16 03:47:10,420 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2024_report.pdf
+2026-04-16 03:47:10,426 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2024.json
+2026-04-16 03:47:10,427 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/Xero_2025.pdf
+2026-04-16 03:47:10,427 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:47:10,465 INFO [1] parse        | format=XERO | rows=46 | sum(balance)=0.00
+2026-04-16 03:47:10,465 INFO 
+[2] validate
+2026-04-16 03:47:10,465 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:47:10,466 INFO Total Balance: 0.00
+2026-04-16 03:47:10,466 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:47:13,765 INFO [3] classify     | deterministic=44 llm=2
+2026-04-16 03:47:13,765 INFO [4] normalize    | rows=46 | sum(balance)=0.00
+2026-04-16 03:47:13,766 INFO [5] reporting    | P&L accounts=26 | BS accounts=20 | suspense=no
+2026-04-16 03:47:13,766 INFO [6] bs_equation    | assets=209601.85 | liabilities=173968.07 | equity_tb=4414.65 | PAT=31219.13 | equity_total=35633.78 | delta=0.00 | balanced
+2026-04-16 03:47:13,767 INFO [detail] TB vs format1 | TB_assets=209601.85 | format1_A=209601.85 | format1_L+E=209601.85 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=35633.78
+2026-04-16 03:47:13,817 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2025_report.pdf
+2026-04-16 03:47:13,824 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2025.json
+2026-04-16 03:59:15,423 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/QBO_2024.pdf
+2026-04-16 03:59:15,423 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:59:15,525 INFO [1] parse        | format=QBO | rows=14 | sum(balance)=0.00
+2026-04-16 03:59:15,526 INFO 
+[2] validate
+2026-04-16 03:59:15,526 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:59:15,526 INFO Total Balance: 0.00
+2026-04-16 03:59:15,527 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:59:15,534 INFO [3] classify     | deterministic=11 human_override=3
+2026-04-16 03:59:15,535 INFO [4] normalize    | rows=14 | sum(balance)=0.00
+2026-04-16 03:59:15,536 INFO [5] reporting    | P&L accounts=2 | BS accounts=12 | suspense=yes amount=-15377.9
+2026-04-16 03:59:15,536 INFO [6] bs_equation    | assets=9815.96 | liabilities=271.79 | equity_tb=14671.71 | PAT=10250.36 | equity_total=24922.07 | delta=-15377.90 | NOT balanced
+2026-04-16 03:59:15,536 INFO [detail] TB vs format1 | TB_assets=9815.96 | format1_A=9815.96 | format1_L+E=9815.96 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=24922.07
+2026-04-16 03:59:15,564 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2024_report.pdf
+2026-04-16 03:59:15,569 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2024.json
+2026-04-16 03:59:15,570 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/QBO_2025.pdf
+2026-04-16 03:59:15,570 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:59:15,634 INFO [1] parse        | format=QBO | rows=13 | sum(balance)=0.00
+2026-04-16 03:59:15,634 INFO 
+[2] validate
+2026-04-16 03:59:15,635 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:59:15,635 INFO Total Balance: 0.00
+2026-04-16 03:59:15,635 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:59:15,644 INFO [3] classify     | deterministic=12 human_override=1
+2026-04-16 03:59:15,645 INFO [4] normalize    | rows=13 | sum(balance)=0.00
+2026-04-16 03:59:15,646 INFO [5] reporting    | P&L accounts=1 | BS accounts=12 | suspense=no
+2026-04-16 03:59:15,646 INFO [6] bs_equation    | assets=9715.96 | liabilities=271.79 | equity_tb=9544.17 | PAT=-100.00 | equity_total=9444.17 | delta=0.00 | balanced
+2026-04-16 03:59:15,646 INFO [detail] TB vs format1 | TB_assets=9715.96 | format1_A=9715.96 | format1_L+E=9715.96 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=9444.17
+2026-04-16 03:59:15,647 INFO 
+--- Statement validation ---
+2026-04-16 03:59:15,647 INFO   [ERROR] Depreciation recorded but no fixed asset present
+2026-04-16 03:59:15,648 INFO   [WARN] Receivables exist but no revenue recorded
+2026-04-16 03:59:15,669 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2025_report.pdf
+2026-04-16 03:59:15,673 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2025.json
+2026-04-16 03:59:15,674 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/Xero_2024.pdf
+2026-04-16 03:59:15,675 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:59:15,714 INFO [1] parse        | format=XERO | rows=37 | sum(balance)=0.00
+2026-04-16 03:59:15,714 INFO 
+[2] validate
+2026-04-16 03:59:15,714 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:59:15,714 INFO Total Balance: 0.00
+2026-04-16 03:59:15,715 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:59:24,138 INFO [3] classify     | deterministic=35 llm=2
+2026-04-16 03:59:24,139 INFO [4] normalize    | rows=37 | sum(balance)=0.00
+2026-04-16 03:59:24,140 INFO [5] reporting    | P&L accounts=21 | BS accounts=16 | suspense=no
+2026-04-16 03:59:24,141 INFO [6] bs_equation    | assets=124859.85 | liabilities=120148.80 | equity_tb=1000.00 | PAT=3711.05 | equity_total=4711.05 | delta=-0.00 | balanced
+2026-04-16 03:59:24,141 INFO [detail] TB vs format1 | TB_assets=124859.85 | format1_A=124859.85 | format1_L+E=124859.85 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=4711.05
+2026-04-16 03:59:24,190 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2024_report.pdf
+2026-04-16 03:59:24,195 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2024.json
+2026-04-16 03:59:24,196 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/Xero_2025.pdf
+2026-04-16 03:59:24,196 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 03:59:24,236 INFO [1] parse        | format=XERO | rows=46 | sum(balance)=0.00
+2026-04-16 03:59:24,237 INFO 
+[2] validate
+2026-04-16 03:59:24,237 INFO --- VALIDATION (raw balances) ---
+2026-04-16 03:59:24,238 INFO Total Balance: 0.00
+2026-04-16 03:59:24,238 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 03:59:27,544 INFO [3] classify     | deterministic=44 llm=2
+2026-04-16 03:59:27,544 INFO [4] normalize    | rows=46 | sum(balance)=0.00
+2026-04-16 03:59:27,545 INFO [5] reporting    | P&L accounts=26 | BS accounts=20 | suspense=no
+2026-04-16 03:59:27,545 INFO [6] bs_equation    | assets=209601.85 | liabilities=173968.07 | equity_tb=4414.65 | PAT=31219.13 | equity_total=35633.78 | delta=0.00 | balanced
+2026-04-16 03:59:27,546 INFO [detail] TB vs format1 | TB_assets=209601.85 | format1_A=209601.85 | format1_L+E=209601.85 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=35633.78
+2026-04-16 03:59:27,597 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2025_report.pdf
+2026-04-16 03:59:27,603 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2025.json
+2026-04-16 04:07:17,646 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/QBO_2024.pdf
+2026-04-16 04:07:17,646 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 04:07:17,750 INFO [1] parse        | format=QBO | rows=14 | sum(balance)=0.00
+2026-04-16 04:07:17,750 INFO 
+[2] validate
+2026-04-16 04:07:17,751 INFO --- VALIDATION (raw balances) ---
+2026-04-16 04:07:17,751 INFO Total Balance: 0.00
+2026-04-16 04:07:17,751 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 04:07:17,760 INFO [3] classify     | deterministic=11 human_override=3
+2026-04-16 04:07:17,760 INFO [4] normalize    | rows=14 | sum(balance)=0.00
+2026-04-16 04:07:17,761 INFO [5] reporting    | P&L accounts=2 | BS accounts=12 | suspense=yes amount=-15377.9
+2026-04-16 04:07:17,761 INFO [6] bs_equation    | assets=9815.96 | liabilities=271.79 | equity_tb=14671.71 | PAT=10250.36 | equity_total=24922.07 | delta=-15377.90 | NOT balanced
+2026-04-16 04:07:17,762 INFO [detail] TB vs format1 | TB_assets=9815.96 | format1_A=9815.96 | format1_L+E=9815.96 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=24922.07
+2026-04-16 04:07:17,789 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2024_report.pdf
+2026-04-16 04:07:17,794 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2024.json
+2026-04-16 04:07:17,795 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/QBO_2025.pdf
+2026-04-16 04:07:17,795 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 04:07:17,873 INFO [1] parse        | format=QBO | rows=13 | sum(balance)=0.00
+2026-04-16 04:07:17,874 INFO 
+[2] validate
+2026-04-16 04:07:17,874 INFO --- VALIDATION (raw balances) ---
+2026-04-16 04:07:17,875 INFO Total Balance: 0.00
+2026-04-16 04:07:17,875 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 04:07:17,885 INFO [3] classify     | deterministic=12 human_override=1
+2026-04-16 04:07:17,885 INFO [4] normalize    | rows=13 | sum(balance)=0.00
+2026-04-16 04:07:17,886 INFO [5] reporting    | P&L accounts=1 | BS accounts=12 | suspense=no
+2026-04-16 04:07:17,886 INFO [6] bs_equation    | assets=9715.96 | liabilities=271.79 | equity_tb=9544.17 | PAT=-100.00 | equity_total=9444.17 | delta=0.00 | balanced
+2026-04-16 04:07:17,887 INFO [detail] TB vs format1 | TB_assets=9715.96 | format1_A=9715.96 | format1_L+E=9715.96 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=9444.17
+2026-04-16 04:07:17,887 INFO 
+--- Statement validation ---
+2026-04-16 04:07:17,887 INFO   [ERROR] Depreciation recorded but no fixed asset present
+2026-04-16 04:07:17,888 INFO   [WARN] Receivables exist but no revenue recorded
+2026-04-16 04:07:17,909 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2025_report.pdf
+2026-04-16 04:07:17,914 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/QBO_2025.json
+2026-04-16 04:07:17,914 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/Xero_2024.pdf
+2026-04-16 04:07:17,915 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 04:07:17,955 INFO [1] parse        | format=XERO | rows=37 | sum(balance)=0.00
+2026-04-16 04:07:17,956 INFO 
+[2] validate
+2026-04-16 04:07:17,957 INFO --- VALIDATION (raw balances) ---
+2026-04-16 04:07:17,957 INFO Total Balance: 0.00
+2026-04-16 04:07:17,957 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 04:07:26,256 INFO [3] classify     | deterministic=35 llm=2
+2026-04-16 04:07:26,257 INFO [4] normalize    | rows=37 | sum(balance)=0.00
+2026-04-16 04:07:26,258 INFO [5] reporting    | P&L accounts=21 | BS accounts=16 | suspense=no
+2026-04-16 04:07:26,259 INFO [6] bs_equation    | assets=124859.85 | liabilities=120148.80 | equity_tb=1000.00 | PAT=3711.05 | equity_total=4711.05 | delta=-0.00 | balanced
+2026-04-16 04:07:26,260 INFO [detail] TB vs format1 | TB_assets=124859.85 | format1_A=124859.85 | format1_L+E=124859.85 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=4711.05
+2026-04-16 04:07:26,314 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2024_report.pdf
+2026-04-16 04:07:26,320 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2024.json
+2026-04-16 04:07:26,321 INFO 
+Processing: /mnt/c/Users/user/Documents/projects/essex/input/Xero_2025.pdf
+2026-04-16 04:07:26,322 INFO Pipeline log (append): /mnt/c/Users/user/Documents/projects/essex/output/pipeline.log
+2026-04-16 04:07:26,364 INFO [1] parse        | format=XERO | rows=46 | sum(balance)=0.00
+2026-04-16 04:07:26,364 INFO 
+[2] validate
+2026-04-16 04:07:26,365 INFO --- VALIDATION (raw balances) ---
+2026-04-16 04:07:26,365 INFO Total Balance: 0.00
+2026-04-16 04:07:26,365 INFO ✅ Trial balance is correct (balanced)
+2026-04-16 04:07:29,653 INFO [3] classify     | deterministic=44 llm=2
+2026-04-16 04:07:29,654 INFO [4] normalize    | rows=46 | sum(balance)=0.00
+2026-04-16 04:07:29,654 INFO [5] reporting    | P&L accounts=26 | BS accounts=20 | suspense=no
+2026-04-16 04:07:29,655 INFO [6] bs_equation    | assets=209601.85 | liabilities=173968.07 | equity_tb=4414.65 | PAT=31219.13 | equity_total=35633.78 | delta=0.00 | balanced
+2026-04-16 04:07:29,655 INFO [detail] TB vs format1 | TB_assets=209601.85 | format1_A=209601.85 | format1_L+E=209601.85 | format1_(L+E-A)=0.0 | fallback_bs_sum=0.0 | equity_for_equation=35633.78
+2026-04-16 04:07:29,708 INFO 
+Saved PDF report to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2025_report.pdf
+2026-04-16 04:07:29,715 INFO 
+Saved trial balance to /mnt/c/Users/user/Documents/projects/essex/output/Xero_2025.json

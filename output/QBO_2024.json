@@ -1,0 +1,248 @@
+{
+  "metadata": {
+    "company_name": "Starfire QB UK Ltd",
+    "report_date": "As of September 30, 2024",
+    "report_type": "trial_balance"
+  },
+  "trial_balance": [
+    {
+      "code": null,
+      "name": "HSBC Bank UK",
+      "debit": 0.0,
+      "credit": 14000.0,
+      "balance": -14000.0,
+      "raw_balance": -14000.0,
+      "classification": {
+        "category": "current_assets",
+        "subcategory": "cash"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['bank']) \u2192 current_assets.cash"
+    },
+    {
+      "code": null,
+      "name": "Debtors",
+      "debit": 15000.0,
+      "credit": 0.0,
+      "balance": 15000.0,
+      "raw_balance": 15000.0,
+      "classification": {
+        "category": "current_assets",
+        "subcategory": "debtors"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['debtor', 'debtors']) \u2192 current_assets.debtors"
+    },
+    {
+      "code": null,
+      "name": "Debtors - EUR",
+      "debit": 443.5,
+      "credit": 0.0,
+      "balance": 443.5,
+      "raw_balance": 443.5,
+      "classification": {
+        "category": "current_assets",
+        "subcategory": "debtors"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['debtor', 'debtors']) \u2192 current_assets.debtors"
+    },
+    {
+      "code": null,
+      "name": "Debtors - USD",
+      "debit": 1261.41,
+      "credit": 0.0,
+      "balance": 1261.41,
+      "raw_balance": 1261.41,
+      "classification": {
+        "category": "current_assets",
+        "subcategory": "debtors"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['debtor', 'debtors']) \u2192 current_assets.debtors"
+    },
+    {
+      "code": null,
+      "name": "Bad debt provision",
+      "debit": 0.0,
+      "credit": 7688.95,
+      "balance": -7688.95,
+      "raw_balance": -7688.95,
+      "classification": {
+        "category": "current_assets",
+        "subcategory": "debtors"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (all_match=[['bad', 'debt', 'provision']]; keywords=['provision']) \u2192 provisions"
+    },
+    {
+      "code": null,
+      "name": "New Account 0909",
+      "debit": 20000.0,
+      "credit": 0.0,
+      "balance": 20000.0,
+      "raw_balance": 20000.0,
+      "classification": {
+        "category": "equity",
+        "subcategory": "retained_earnings"
+      },
+      "classification_type": "human_override",
+      "confidence": 1.0,
+      "reason": "human override"
+    },
+    {
+      "code": null,
+      "name": "Undeposited Funds",
+      "debit": 14800.0,
+      "credit": 0.0,
+      "balance": 14800.0,
+      "raw_balance": 14800.0,
+      "classification": {
+        "category": "current_assets",
+        "subcategory": "cash"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['undeposited funds']) \u2192 current_assets.cash"
+    },
+    {
+      "code": null,
+      "name": "Creditors",
+      "debit": 3000.0,
+      "credit": 0.0,
+      "balance": 3000.0,
+      "raw_balance": 3000.0,
+      "classification": {
+        "category": "current_liabilities"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['creditor', 'creditors']) \u2192 current_liabilities"
+    },
+    {
+      "code": null,
+      "name": "Creditors - EUR",
+      "debit": 0.0,
+      "credit": 1241.8,
+      "balance": -1241.8,
+      "raw_balance": -1241.8,
+      "classification": {
+        "category": "current_liabilities"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['creditor', 'creditors']) \u2192 current_liabilities"
+    },
+    {
+      "code": null,
+      "name": "Creditors - USD",
+      "debit": 0.0,
+      "credit": 2029.99,
+      "balance": -2029.99,
+      "raw_balance": -2029.99,
+      "classification": {
+        "category": "current_liabilities"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['creditor', 'creditors']) \u2192 current_liabilities"
+    },
+    {
+      "code": null,
+      "name": "Retained Earnings",
+      "debit": 0.0,
+      "credit": 14671.71,
+      "balance": -14671.71,
+      "raw_balance": -14671.71,
+      "classification": {
+        "category": "equity",
+        "subcategory": "retained_earnings"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['retained earnings']) \u2192 equity.retained_earnings"
+    },
+    {
+      "code": null,
+      "name": "Retained profit balance forward account",
+      "debit": 0.0,
+      "credit": 20000.0,
+      "balance": -20000.0,
+      "raw_balance": -20000.0,
+      "classification": {
+        "category": "equity",
+        "subcategory": "retained_earnings"
+      },
+      "classification_type": "deterministic",
+      "confidence": 1.0,
+      "reason": "schema (keywords=['retained profit', 'balance forward']) \u2192 equity.retained_earnings"
+    },
+    {
+      "code": null,
+      "name": "Test Income",
+      "debit": 7688.95,
+      "credit": 0.0,
+      "balance": 7688.95,
+      "raw_balance": 7688.95,
+      "classification": {
+        "category": "revenue",
+        "subcategory": "turnover"
+      },
+      "classification_type": "human_override",
+      "confidence": 1.0,
+      "reason": "human override"
+    },
+    {
+      "code": null,
+      "name": "Test Servic",
+      "debit": 0.0,
+      "credit": 2561.41,
+      "balance": -2561.41,
+      "raw_balance": -2561.41,
+      "classification": {
+        "category": "revenue",
+        "subcategory": "turnover"
+      },
+      "classification_type": "human_override",
+      "confidence": 1.0,
+      "reason": "human override"
+    },
+    {
+      "code": "SUSPENSE_ACCOUNT",
+      "name": "Suspense adjustment",
+      "debit": 0.0,
+      "credit": 15377.9,
+      "balance": -15377.9,
+      "raw_balance": -15377.9,
+      "classification": {
+        "category": "equity",
+        "subcategory": "suspense"
+      },
+      "classification_type": "synthetic",
+      "confidence": 1.0,
+      "reason": "Format1 balance sheet A vs L+E discrepancy",
+      "synthetic": true,
+      "suspense": true
+    }
+  ],
+  "retained_earnings": {
+    "raw": 14671.71,
+    "profit_after_tax": 10250.36,
+    "closing": 24922.07,
+    "brought_forward": 14671.71,
+    "pat_already_in_tb_retained": false
+  },
+  "balance_sheet_suspense": {
+    "amount": -15377.9,
+    "format1_total_assets": 9815.96,
+    "format1_total_liabilities": 271.79,
+    "format1_total_equity_before_suspense": 24922.07,
+    "format1_total_equity_after_suspense": 9544.17,
+    "line_key": "V. Suspense account"
+  }
+}
