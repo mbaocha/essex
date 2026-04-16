@@ -1,0 +1,14 @@
+{
+  "new account 0909": {
+    "category": "equity",
+    "subcategory": "reserves"
+  },
+  "test income": {
+    "category": "revenue",
+    "subcategory": "turnover"
+  },
+  "test servic": {
+    "category": "revenue",
+    "subcategory": "turnover"
+  }
+}
